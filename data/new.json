@@ -1,7 +1,187 @@
 {
- "generated_at": "2026-11-28T03:50:44+09:00",
+ "generated_at": "2026-11-29T02:28:22+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-movie:5f1cf770818f",
+   "source": "walker-kansai-movie",
+   "source_name": "ウォーカープラス 関西 映画イベント",
+   "genre": "映画",
+   "title": "クリスマス星空コンサートを楽しもう",
+   "url": "https://www.walkerplus.com/event/ar0727e623344/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-anime:b25d9400b9ef",
+   "source": "walker-kansai-anime",
+   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
+   "genre": "アニメ・マンガ",
+   "title": "ボトルキャップタワーにチャレンジ！",
+   "url": "https://www.walkerplus.com/event/ar0728e625953/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-horror-exhibit-kansai:c931bc86bbde",
+   "source": "news-horror-exhibit-kansai",
+   "source_name": "ニュース: 関西のホラー展示",
+   "genre": "アート・展示",
+   "title": "【きょうから】死後の世界ってどんなの？『地獄に堕ちる展』が大阪で初開催、ホラー要素も強めな全貌を公開（Lmaga.jp） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1Jhd1ZWcFdTWFRZMTljRUVKUVo0NmJrRU9CU0FXbXVpWWgxblBtV2E4d0VrUHd1ODFrU21qcjJVR2Fla0txUzM1dk9nQm5OdTVKWDI3VTl6WDI5R3ViWTFOdTlsNDVGTWxPQ0hNUWtTRGZOTzA0THBFX2ZDQWM?oc=5",
+   "published": "2026-11-28T10:30:00+09:00",
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:9d6e3f86694e",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 弥壱/桂 力造/桂 ちきん（マジカル落語） 桂 三扇/仲入り/桂 楽珍/ 露の 新幸/桂 九雀 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17392/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b80fde6c92a8",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 弥壱/桂 力造/桂 ちきん（マジカル落語） 桂 三扇/仲入り/桂 楽珍/ 露の 新幸/桂 九雀 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17393/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:0d62951abd2d",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 弥壱/桂 力造/桂 ちきん（マジカル落語） 林家 染雀/仲入り/桂 楽珍/ 露の 新幸/桂 九雀 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17394/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b788e73a28ce",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 弥壱/桂 力造/桂 ちきん（マジカル落語） 林家 染雀/仲入り/桂 楽珍/ 露の 新幸/桂 九雀 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17395/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:c7540f604960",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 九寿玉/桂 力造/桂 ちきん（マジカル落語） 桂 三扇/仲入り/桂 楽珍/ 露の 新幸/桂 九雀 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17396/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:504cd60f6713",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 かかお/桂 力造/桂 ちきん（マジカル落語） 桂 三扇/仲入り/桂 楽珍/ 露の 新幸/桂 あやめ 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17398/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:403cc8813631",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 月亭 柳正/桂 力造/桂 ちきん（マジカル落語） 桂 三扇/仲入り/桂 楽珍/ 露の 新幸/桂 米二 11/28（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17397/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kintetsu-artkan:8933d61f3c3c",
+   "source": "kintetsu-artkan",
+   "source_name": "近鉄アート館",
+   "genre": "お笑い",
+   "title": "林幸治郎のちんどん演芸館",
+   "url": "https://kintetsuartkan.jp/info/1274/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kintetsu-artkan:2cbc5a31675d",
+   "source": "kintetsu-artkan",
+   "source_name": "近鉄アート館",
+   "genre": "お笑い",
+   "title": "2026年11月28日",
+   "url": "https://kintetsuartkan.jp/info/1246/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:fe2cbedb5c09",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "【大阪・なんば】あなたも地獄いき！？『地獄に堕ちる展』を先行体験！恐ろしくも美しい地獄の世界へ",
+   "url": "https://happyell.co.jp/jigoku-ni-ochiru2026",
+   "published": "2026-11-28T22:06:53+09:00",
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:6397462e7078",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "GREEN×EXPO 2027 パビリオン予約一覧｜完全予約制・予約不要の施設は？",
+   "url": "https://happyell.co.jp/expo2027-pavilion-reservation",
+   "published": "2026-11-28T06:30:19+09:00",
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
+  {
+   "id": "aoboo-comitre:a52be1596c00",
+   "source": "aoboo-comitre",
+   "source_name": "こみっく☆トレジャー（青ブーブー通信社）",
+   "genre": "アニメ・マンガ",
+   "title": "こみっく☆トレジャー（青ブーブー通信社） のページが更新されました",
+   "url": "https://aoboo.jp/",
+   "published": null,
+   "first_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
+   "baseline": false
+  },
   {
    "id": "ngk:0c96bf3afc3a",
    "source": "ngk",
@@ -11,7 +191,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/1114-14-2.html",
    "published": null,
    "first_seen": "2026-11-28T03:50:44+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -23,7 +203,7 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWxWbUJyclRfcDVGb2dFS2pMNmRPVTZzWG9FWjJ5ajYtSTZ6TEhWSkZtNTVEbGJHOHBDTEJWX3JhVXF0WVZHRFRtekpIbTJSTFdsMjhVNExJdjFmb0FhT2V1aUkxdV90MkxMbzZQdE9rZ2FIVjNUX2JzT25EVEJiY3Z4d9IBiAFBVV95cUxPZUlfZmM2dURMN1d1WTdCeDZkZTFVRF8tVmxwNDltVlVzdklOc041ZlhkQ2h0dENhcTRFRGVYU2VFM05BTDl4NmdtLTZuUkt5Wm83VGhnNV9HQmlMNmx6MVYzRHktVXRKaTZZMkFGWkZOS3F2eVFsWEJ2bGtEaDE3dTVuYlhaSC1w?oc=5",
    "published": "2026-11-20T16:19:00+09:00",
    "first_seen": "2026-11-28T03:50:44+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -35,7 +215,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e619806/",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -47,7 +227,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e619806/",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -59,7 +239,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e619806/",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -71,7 +251,7 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1dXhoMGowRnc2N2gtVlBIeG1qVmxBMmRrMmREV2J1X2NrMmMySlo0UnBudzVfMlhwWU1sdnNrT3NZN0xTWG9iODJ3Yw?oc=5",
    "published": "2026-11-26T12:20:32+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-27T03:56:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -83,7 +263,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYm1CSVFJQmZZQ2Jfb19wa2JOdzIyMUNRc3g0bWVPZUlOWk5QV2VkXzJZWFg3LUZPU21ud0lUMldWZ09XcDFUNGlxNnlQUjBnSGRORm01MVphbmN5UEx2ZA?oc=5",
    "published": "2026-11-18T14:00:00+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -107,7 +287,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZTdFWWtVb01tNzAydk9YYjlMTVFoeXZlVnVnZWhRYjRjTEhoNVg1QU9vdDV5R1ZuZ3RNbXJyTmRfMGhDbXJiM0p2VVo4Q2N3Z2ZGSnRsN2FRZ0ht?oc=5",
    "published": "2026-11-19T20:24:00+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-27T03:56:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -119,7 +299,7 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1ZmMzWVZ3ZGxtN3pwWEVlejJzbFJrMlpmRmZyS0FVcmxSbE1NWGVSWjVpMGNVUWkycm5BUnBLdExCLUx0SW16VkN3Wlg3TnJHZ1ctcVJrMUV2U1RWMEhUbi12TWZzQlpFZm03dlpKa9IBdEFVX3lxTE81b1NPQ1NsVXozYzBYakYxclFvNmFYbVoycUlJN3RPS1FJcEhjdllxUVFSTHMySmxIYmV4N1pieklMcWU1Y0Z6N0tQVTlnUlRxYzltMnRtbFlBX0YtbldQZ09wUllwUTlFblBCaHNaOTNyS3hJ?oc=5",
    "published": "2026-11-19T20:29:31+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -131,7 +311,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1ZKMG16VnBwWEc2cnFWNmp2aUxFSXIyYWNIUVJSXzZrWXhRODE1bHFYQ0s0Q0lIa2MzWTFUTHJQb1ltcURBUXR2dGxCZEp1QlNCNzd6bTExTE5rZ0QtMnZkbDNGR0JDZW1wMWpmMkJ6WDJwS2duSnBYdVBQU1kyR2hFNW0tVkJlS2hLR0ln?oc=5",
    "published": "2026-11-19T22:22:59+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-27T03:56:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -143,7 +323,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZmMyejFoYWtleHBwX0xyamMySWsxM2swaFBNTGJ6Ym9iS21Kc3VPMkZYVThDVVVHODRWNjNRX3NsblU0ejJ3LUpLV3M3NGUtc180U1VDeXcyYWlZekJSUVg0QWRfVzNSbDkyejcwUmMyOWl1Y3pYak5tZEpkTUE?oc=5",
    "published": "2026-11-19T18:00:48+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-27T03:56:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -155,7 +335,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEUteldkejlqekI5UG00UzZsY0hMbDluRVdaY3daMFFfYk04RU5semVaVDBWNTRDN3AtaFh5YlNRQWduQnJWckdOX00zcVR4ZDVfaG45WTFWa3QxdXowSXkwVHJJUE1ZbHVDeUdSTjdaVVlnZGpnZUZDd2M5N05QZ2ZGRjBaRXFEZW5ySmF3?oc=5",
    "published": "2026-11-19T18:00:48+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-27T03:56:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -167,7 +347,7 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85SWFVdW1zTWZIaWVFbzl0RzJBUkpHd29LSFpHaklldjg0MnI4bDhvOW9ZaVZ6M0tpUnpZdy11SFdRUUY1VW1aWmptZFFERWdHN1NucG40VTVRVEw3cGpMUGFlRS12bjhsNG1mSWV2R1YyNzlXMUtv0gF_QVVfeXFMTzJfNjRsdE16YnVoWF9yTlVERzdMcEw1aWZGMU92bHhhRVk1WjFqckpYUzR5Q3VtOE0wZDBGZmQzX3dNYlAwT213ak96cXJlRmJTeWU2WnhBRjkyeG1EU2lsN3lNb0NPSUQ1S1dWYnRweEVzWFhjdkpJeG5oUnRNcw?oc=5",
    "published": "2026-11-19T18:01:00+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-27T03:56:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -179,7 +359,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/127-1.html",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -191,7 +371,7 @@
    "url": "https://happyell.co.jp/strict-g-lucua-osaka2026",
    "published": "2026-11-26T13:10:58+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -203,7 +383,7 @@
    "url": "https://happyell.co.jp/sumasea-christmas2026",
    "published": "2026-11-26T15:26:50+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -215,7 +395,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e621361/",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -227,7 +407,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e620734/",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -239,7 +419,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e620734/",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -251,7 +431,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e620734/",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -263,7 +443,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/1217.html",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -275,7 +455,7 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE83TE8zV0xCSGF0YTFZQUZoY1ZHQWgyWVlWZjBIVEpWQmk3YnNJX0VCYUdPSDJYV0ZnUGtZWWlRenJCc3M?oc=5",
    "published": "2026-11-24T10:06:06+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-26T04:07:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -299,7 +479,7 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0wcEdLZXF3M1BOQjNNRWVoMTQ2MGFORzY3M19DMkt5V0h6OU9wN2J1QUdwcGp1dDJwYy05SW9Va1p4Z2c?oc=5",
    "published": "2026-11-19T12:04:17+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-26T04:07:39+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -311,7 +491,7 @@
    "url": "https://happyell.co.jp/harrypotter-mahoudokoro-osaka",
    "published": "2026-11-25T10:09:54+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -323,7 +503,7 @@
    "url": "https://happyell.co.jp/starwars-store-osaka",
    "published": "2026-11-25T11:41:52+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -335,7 +515,7 @@
    "url": "https://happyell.co.jp/ultraman-store-osaka",
    "published": "2026-11-25T11:23:39+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -371,7 +551,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e617179/",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-25T05:05:30+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -407,7 +587,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/10-1.html",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -419,7 +599,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBENWhCd05qTjFHb0NfMk91UnZucUwtQUk2ZExaOGNGQ1ItcGlnM3REVnkyY3pfd2NjTVJMZ1VoMDlwOXBXeVBMTDVHN3BTcFplQzhjalM3UUkyRFZt?oc=5",
    "published": "2026-11-23T09:13:29+09:00",
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -431,7 +611,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ha05wMmUyWXllMnowdGxnOU5KX0FnMGg4RnZuSnBWNGVSRTR4X3ZVOHJrN3pEbmpOYUlZZG5Fc3lVOXkwNjlkZGNFMDVJeDBwb2YwTk5OaHYxQmRZQjhpalZyX1lJMEQ1dGdna01peFc?oc=5",
    "published": "2026-11-21T18:00:03+09:00",
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -443,7 +623,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/8-12.html",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -455,7 +635,7 @@
    "url": "https://happyell.co.jp/gwi-sawa-ips2026",
    "published": "2026-11-24T07:00:11+09:00",
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -479,7 +659,7 @@
    "url": "https://demachiza.com/event/20676",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -491,7 +671,7 @@
    "url": "https://demachiza.com/event/20678",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -503,7 +683,7 @@
    "url": "https://demachiza.com/event/20683",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -515,7 +695,7 @@
    "url": "https://demachiza.com/event/20675",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -527,7 +707,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/2025112025.html",
    "published": null,
    "first_seen": "2026-11-24T06:11:53+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -539,7 +719,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e614734/",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -575,7 +755,7 @@
    "url": "https://www.walkerplus.com/event/ar0729e622742/",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -587,7 +767,7 @@
    "url": "https://www.akaboo.jp/event/item/20207251.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -599,7 +779,7 @@
    "url": "https://www.akaboo.jp/event/item/20207253.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -611,7 +791,7 @@
    "url": "https://www.akaboo.jp/event/item/20207246.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -623,7 +803,7 @@
    "url": "https://www.akaboo.jp/event/item/20207245.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -635,7 +815,7 @@
    "url": "https://www.akaboo.jp/event/item/20207249.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -647,7 +827,7 @@
    "url": "https://www.akaboo.jp/event/item/20207252.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -659,7 +839,7 @@
    "url": "https://www.akaboo.jp/event/item/20207256.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -671,7 +851,7 @@
    "url": "https://www.akaboo.jp/event/item/20207250.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -683,7 +863,7 @@
    "url": "https://www.akaboo.jp/event/item/20207243.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -695,7 +875,7 @@
    "url": "https://www.akaboo.jp/event/item/20207248.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -707,7 +887,7 @@
    "url": "https://www.akaboo.jp/event/item/20207242.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -719,7 +899,7 @@
    "url": "https://www.akaboo.jp/event/item/20207241.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -731,7 +911,7 @@
    "url": "https://www.akaboo.jp/event/item/20207247.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -743,7 +923,7 @@
    "url": "https://www.akaboo.jp/event/item/20207257.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -755,7 +935,7 @@
    "url": "https://www.akaboo.jp/event/item/20207254.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -779,7 +959,7 @@
    "url": "https://www.akaboo.jp/event/item/20207446.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -791,7 +971,7 @@
    "url": "https://www.akaboo.jp/event/item/20207255.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -803,7 +983,7 @@
    "url": "https://www.akaboo.jp/event/item/20207244.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -815,7 +995,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aUHdJQ3V1ZVl6bDVPWmdGNndSeGtROWpKaDdFM0N0My0xSXlJOVgyaTU4Snh1YTFRdV9Pd05YQmJBT1E1X2tZVk13bFg1LVV0YW83RlFhMl9qcEN1T21R?oc=5",
    "published": "2026-11-06T17:00:00+09:00",
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -839,7 +1019,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04aFNpZmVEYjNxTEs3eG5VQ3hBLXA3SmVqZUY4MHp0ZENIRnJmRXdQS05pdjNZcmFvVDN2MHU5NWlwVU54UWliX1BZMFE4dw?oc=5",
    "published": "2026-11-18T13:24:00+09:00",
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -887,7 +1067,7 @@
    "url": "https://www.nanagei.com/mv/mv_n2233.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -899,7 +1079,7 @@
    "url": "https://www.nanagei.com/mv/mv_n2234.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -911,7 +1091,7 @@
    "url": "https://www.nanagei.com/mv/mv_n2232.html",
    "published": null,
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -923,7 +1103,7 @@
    "url": "https://happyell.co.jp/osaka-illuminage2026",
    "published": "2026-11-22T10:17:31+09:00",
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   },
   {
@@ -935,151 +1115,7 @@
    "url": "https://happyell.co.jp/banpaku-yozora-art2026",
    "published": "2026-11-22T11:56:38+09:00",
    "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "oaff:6858cc727483",
-   "source": "oaff",
-   "source_name": "大阪アジアン映画祭",
-   "genre": "映画",
-   "title": "Now Showing26.12",
-   "url": "https://oaff.jp/news/now-showing26-12/",
-   "published": "2026-11-21T09:45:37+09:00",
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:b0e742a2a766",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "エヴァ30周年記念展「ALL OF EVANGELION」大阪会場に前田真宏の巨大壁面画が登場！松原秀典の在廊ドローイングがグッズ3種に - にじめん",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUX2ZfU3NHMklJVUlZbHh6Nl9hVkdOV3U0QnFmUUktYy1qNWhkS0NRaVdMcVVYUVptVGcwdFFWcTFTaHo0cmVRdVpBcmxUckJzYXBhUHVObw?oc=5",
-   "published": "2026-11-21T18:27:00+09:00",
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-23T02:02:57+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:2905b9f00540",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "「エヴァンゲリオン」30周年記念展、大阪会場に前田真宏の巨大壁面画が登場！松原秀典のドローイング作品もグッズ化 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50dTdEelVEWVFYQTNTa19nM1pBOHlldEd4dDVYZDZyQVJQZEdQcGVsR0NWbXdzRU13RVdnUDhMOUNRU2pHWUowYTFtb2FCQ2dvMnAyMzhyUE1lOUowaTJBVTFqTWlFQUNtTG9tYUxLRjZsY2ZZd2NzR3hCVm1LTnc?oc=5",
-   "published": "2026-11-21T18:00:03+09:00",
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:7e9210c85acd",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "「エヴァンゲリオン」30周年記念展、大阪会場に前田真宏の巨大壁面画が登場！松原秀典のドローイング作品もグッズ化 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3BqR0tTU0xfejRWVm1NaXpJVWd2QmR3TGJ3UnJ1TnJWazZ6NjJxdGpCREN0bWFNdmdXbFBtaGVvUjM3eE1kTzJPSUdNV1lJUlMzT0ZQQ2ZzdXAyd0t4MTIzc2xHcHpRSThicGpWaHVJM2NiQXQtZFdiWDhJOWNtUkpoSll4LXctZURJSDN3?oc=5",
-   "published": "2026-11-21T19:15:51+09:00",
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-26T04:07:39+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:88e3e763debb",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 桂 九寿玉/笑福亭 笑助/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 露の 眞/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17352/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:00667d8421b4",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 桂 九寿玉/笑福亭 笑助/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 露の 瑞/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17354/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:025f24444cbe",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 桂 九寿玉/笑福亭 笑助/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 露の 瑞/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17350/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:2c47b00cf548",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 桂 九寿玉/笑福亭 笑助/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 露の 瑞/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17351/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:f785bee88742",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 桂 九寿玉/笑福亭 笑助/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 桂 三扇/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17353/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:97038752d67f",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 桂 九寿玉/桂 ちきん/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 露の 瑞/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17356/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:a95ce7ebed1a",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "開演前の一席 未定/ 月亭 柳正/笑福亭 笑助/瀧川 一紀（手品） 桂 枝三郎/仲入り/笑福亭 遊喬/ 露の 瑞/桂 春若 11/21（土）よりチケット発売開始！！ 1月4日（月）より喜楽館昼席料金を改定をいたしました。 一般前売：2,600円 当日：3,000円 65歳以上前売：2,500円 当日：2,600円 タニマチ：2,300円（前売・当日共） ※障がい者、学生、小中学生料金の変更はございません。 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
-   "url": "https://kobe-kirakukan.jp/performances/17355/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kintetsu-artkan:62383694fe16",
-   "source": "kintetsu-artkan",
-   "source_name": "近鉄アート館",
-   "genre": "お笑い",
-   "title": "［ハルカス寄席 １月］",
-   "url": "https://kintetsuartkan.jp/info/1244/",
-   "published": null,
-   "first_seen": "2026-11-22T01:43:21+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
+   "last_seen": "2026-11-29T02:28:22+09:00",
    "baseline": false
   }
  ]
