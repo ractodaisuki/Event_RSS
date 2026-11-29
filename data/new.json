@@ -1,7 +1,127 @@
 {
- "generated_at": "2026-11-29T02:28:22+09:00",
+ "generated_at": "2026-11-30T02:40:04+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-owarai:2505a4932849",
+   "source": "walker-kansai-owarai",
+   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
+   "genre": "お笑い",
+   "title": "茨木の商店街で落語を聞く会「いばなか落語会」",
+   "url": "https://www.walkerplus.com/event/ar0727e623078/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-owarai:523f152d5f12",
+   "source": "walker-kansai-owarai",
+   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
+   "genre": "お笑い",
+   "title": "次代を担う若手が先輩の胸を借りて大奮闘！",
+   "url": "https://www.walkerplus.com/event/ar0727e610501/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-owarai:7fc4af4c35e8",
+   "source": "walker-kansai-owarai",
+   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
+   "genre": "お笑い",
+   "title": "地獄に堕ちる展",
+   "url": "https://www.walkerplus.com/event/ar0727e620360/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-movie:7fc4af4c35e8",
+   "source": "walker-kansai-movie",
+   "source_name": "ウォーカープラス 関西 映画イベント",
+   "genre": "映画",
+   "title": "地獄に堕ちる展",
+   "url": "https://www.walkerplus.com/event/ar0727e620360/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-movie:8d7e3fed1e15",
+   "source": "walker-kansai-movie",
+   "source_name": "ウォーカープラス 関西 映画イベント",
+   "genre": "映画",
+   "title": "ウィークエンド・シネマ1月「キクとイサム」",
+   "url": "https://www.walkerplus.com/event/ar0727e622009/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-movie:faadbe227f66",
+   "source": "walker-kansai-movie",
+   "source_name": "ウォーカープラス 関西 映画イベント",
+   "genre": "映画",
+   "title": "とよキネマVol.87 「希望のかなた」",
+   "url": "https://www.walkerplus.com/event/ar0727e623818/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-anime:7fc4af4c35e8",
+   "source": "walker-kansai-anime",
+   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
+   "genre": "アニメ・マンガ",
+   "title": "地獄に堕ちる展",
+   "url": "https://www.walkerplus.com/event/ar0727e620360/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-evangelion-kansai:355943496710",
+   "source": "news-evangelion-kansai",
+   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
+   "genre": "アニメ・マンガ",
+   "title": "【大阪】『エヴァンゲリオン』前田真宏氏が描いた巨大壁面画、ひらパーで初公開へ 「30周年記念展」追加情報 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FdnhTekpPMDlTRkJjV2RpU0ZELWl0Y3ZRNnNfUnRVM1J5eVptUW9KaDIyb3Z2ZXBUUmxVX2xoVDIydVp4QzR5TEFUbm1yTXZVeno5bnlhcmxYdUhESjJHZWRYbWo4Q3pUb2hCZg?oc=5",
+   "published": "2026-11-18T17:00:00+09:00",
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "nanagei:4e883a935f17",
+   "source": "nanagei",
+   "source_name": "第七藝術劇場 上映作品・イベント",
+   "genre": "映画",
+   "title": "--> 1/9(土)～ 賢き川",
+   "url": "https://www.nanagei.com/mv/mv_n2235.html",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
+  {
+   "id": "aoboo-comitre:921ff7ce8847",
+   "source": "aoboo-comitre",
+   "source_name": "こみっく☆トレジャー（青ブーブー通信社）",
+   "genre": "アニメ・マンガ",
+   "title": "こみっく☆トレジャー（青ブーブー通信社） のページが更新されました",
+   "url": "https://aoboo.jp/",
+   "published": null,
+   "first_seen": "2026-11-30T02:40:04+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
+   "baseline": false
+  },
   {
    "id": "walker-kansai-movie:5f1cf770818f",
    "source": "walker-kansai-movie",
@@ -11,7 +131,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e623344/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -23,7 +143,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e625953/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -35,7 +155,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1Jhd1ZWcFdTWFRZMTljRUVKUVo0NmJrRU9CU0FXbXVpWWgxblBtV2E4d0VrUHd1ODFrU21qcjJVR2Fla0txUzM1dk9nQm5OdTVKWDI3VTl6WDI5R3ViWTFOdTlsNDVGTWxPQ0hNUWtTRGZOTzA0THBFX2ZDQWM?oc=5",
    "published": "2026-11-28T10:30:00+09:00",
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -47,7 +167,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17392/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -59,7 +179,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17393/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -71,7 +191,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17394/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -83,7 +203,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17395/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -95,7 +215,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17396/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -107,7 +227,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17398/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -119,7 +239,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17397/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -131,7 +251,7 @@
    "url": "https://kintetsuartkan.jp/info/1274/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -143,7 +263,7 @@
    "url": "https://kintetsuartkan.jp/info/1246/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -155,7 +275,7 @@
    "url": "https://happyell.co.jp/jigoku-ni-ochiru2026",
    "published": "2026-11-28T22:06:53+09:00",
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -167,7 +287,7 @@
    "url": "https://happyell.co.jp/expo2027-pavilion-reservation",
    "published": "2026-11-28T06:30:19+09:00",
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -191,7 +311,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/1114-14-2.html",
    "published": null,
    "first_seen": "2026-11-28T03:50:44+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -215,7 +335,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e619806/",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -227,7 +347,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e619806/",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -239,7 +359,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e619806/",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -263,7 +383,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYm1CSVFJQmZZQ2Jfb19wa2JOdzIyMUNRc3g0bWVPZUlOWk5QV2VkXzJZWFg3LUZPU21ud0lUMldWZ09XcDFUNGlxNnlQUjBnSGRORm01MVphbmN5UEx2ZA?oc=5",
    "published": "2026-11-18T14:00:00+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -359,7 +479,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/127-1.html",
    "published": null,
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -371,7 +491,7 @@
    "url": "https://happyell.co.jp/strict-g-lucua-osaka2026",
    "published": "2026-11-26T13:10:58+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -383,7 +503,7 @@
    "url": "https://happyell.co.jp/sumasea-christmas2026",
    "published": "2026-11-26T15:26:50+09:00",
    "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -395,7 +515,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e621361/",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -443,7 +563,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/1217.html",
    "published": null,
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -479,7 +599,7 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0wcEdLZXF3M1BOQjNNRWVoMTQ2MGFORzY3M19DMkt5V0h6OU9wN2J1QUdwcGp1dDJwYy05SW9Va1p4Z2c?oc=5",
    "published": "2026-11-19T12:04:17+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -491,7 +611,7 @@
    "url": "https://happyell.co.jp/harrypotter-mahoudokoro-osaka",
    "published": "2026-11-25T10:09:54+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -503,7 +623,7 @@
    "url": "https://happyell.co.jp/starwars-store-osaka",
    "published": "2026-11-25T11:41:52+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -515,7 +635,7 @@
    "url": "https://happyell.co.jp/ultraman-store-osaka",
    "published": "2026-11-25T11:23:39+09:00",
    "first_seen": "2026-11-26T04:07:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -587,7 +707,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/10-1.html",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -611,7 +731,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ha05wMmUyWXllMnowdGxnOU5KX0FnMGg4RnZuSnBWNGVSRTR4X3ZVOHJrN3pEbmpOYUlZZG5Fc3lVOXkwNjlkZGNFMDVJeDBwb2YwTk5OaHYxQmRZQjhpalZyX1lJMEQ1dGdna01peFc?oc=5",
    "published": "2026-11-21T18:00:03+09:00",
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -623,7 +743,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/8-12.html",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -635,7 +755,7 @@
    "url": "https://happyell.co.jp/gwi-sawa-ips2026",
    "published": "2026-11-24T07:00:11+09:00",
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -659,7 +779,7 @@
    "url": "https://demachiza.com/event/20676",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -671,7 +791,7 @@
    "url": "https://demachiza.com/event/20678",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -683,7 +803,7 @@
    "url": "https://demachiza.com/event/20683",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -695,7 +815,7 @@
    "url": "https://demachiza.com/event/20675",
    "published": null,
    "first_seen": "2026-11-25T05:05:30+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   },
   {
@@ -707,415 +827,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/2025112025.html",
    "published": null,
    "first_seen": "2026-11-24T06:11:53+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:ba1e85bea055",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "第92回 りっくぷち寄席 ～新春 林家一門会～",
-   "url": "https://www.walkerplus.com/event/ar0727e614734/",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:411ee4ad9b1d",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "二人が満を持してタッグを組みます！",
-   "url": "https://www.walkerplus.com/event/ar0726e620375/",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:7c5989505d1c",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "カンテレ祭り！2026 よ～いドン！フェス～人気番組大集合～",
-   "url": "https://www.walkerplus.com/event/ar0727e568492/",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-23T02:02:57+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:d989547cf1b8",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "『想いを、貫く』 講談と琵琶で聴く時頼廻国伝説と赤穂義士伝",
-   "url": "https://www.walkerplus.com/event/ar0729e622742/",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:52235c03eff7",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超魔界闘場 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207251.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:58aa1167d710",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超調査ファイルNo.00 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207253.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:4a21be55c042",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超盤上の創造主 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207246.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:59da9de4d135",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超満腹御礼 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207245.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:19be5b1826ba",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超明治劇剣浪漫祭典 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207249.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:5e3e7d30dd28",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超光速タッチダウン 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207252.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:cc3489b75dc6",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超光は強く影は濃く 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207256.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:a01aa96c9c84",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超仙人万来 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207250.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:ed7065a3493d",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超シンフォニーソウル 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207243.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:ba1135aabf0d",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超Soul of Spirit 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207248.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:547d59ee7dbe",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超SECRET REQUEST 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207242.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:daed09c13c8f",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超ENDLESS×HUNTER 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207241.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:b31add2b1a4e",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "超Back to the field 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207247.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:1cbbe1d21f74",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "全国大会GSΩ 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207257.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:6c3efdbea462",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "Super Wingマーケット 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207254.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:210bacfb6254",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "SUPER RTS!! 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207258.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-26T04:07:39+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:d42dfc041429",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "SUPER COMIC CITY 関西 2027",
-   "url": "https://www.akaboo.jp/event/item/20207446.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:cc4a605df03d",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "SUPER BURST OUT 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207255.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "shimeken-osaka:f6539b0fb227",
-   "source": "shimeken-osaka",
-   "source_name": "同人イベントNAVI 大阪府",
-   "genre": "アニメ・マンガ",
-   "title": "SUPER BRAVE ADVENTURE 2027冬",
-   "url": "https://www.akaboo.jp/event/item/20207244.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-nashi-horror:eee366e96350",
-   "source": "news-nashi-horror",
-   "source_name": "ニュース: 梨（ホラー作家）の展示・イベント",
-   "genre": "アート・展示",
-   "title": "【恐怖心展福岡会場】ホラー作家・梨氏のトークイベント開催決定！ - Koubo",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aUHdJQ3V1ZVl6bDVPWmdGNndSeGtROWpKaDdFM0N0My0xSXlJOVgyaTU4Snh1YTFRdV9Pd05YQmJBT1E1X2tZVk13bFg1LVV0YW83RlFhMl9qcEN1T21R?oc=5",
-   "published": "2026-11-06T17:00:00+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-nashi-horror:15684b57d834",
-   "source": "news-nashi-horror",
-   "source_name": "ニュース: 梨（ホラー作家）の展示・イベント",
-   "genre": "アート・展示",
-   "title": "【恐怖心展福岡会場】ホラー作家・梨氏のトークイベント開催決定！ - Game*Spark",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXVVJDb21vdXprVWYwajloZDlRSExYV0djaGNtU211a1RGSXBmWlZOSmdPZ3VCQlVMeFA2SWw0TllaU21OX2lidm9vcTRTcEhYTHlsQV9aU1Q3ZkYzNmdLZDJ3dXNENS10UnZSaHdn?oc=5",
-   "published": "2026-11-06T17:00:00+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-mujinzo-live:56a468b4457e",
-   "source": "news-mujinzo-live",
-   "source_name": "ニュース: 無尽蔵 の公演",
-   "genre": "お笑い",
-   "title": "年末に「大阪サンパチ寄席」開催 ラジバンダリ西井、ヤング、どんぐり兄弟、無尽蔵が東西交流 - ナタリー",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04aFNpZmVEYjNxTEs3eG5VQ3hBLXA3SmVqZUY4MHp0ZENIRnJmRXdQS05pdjNZcmFvVDN2MHU5NWlwVU54UWliX1BZMFE4dw?oc=5",
-   "published": "2026-11-18T13:24:00+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-horror-exhibit-kansai:c68b51bfc6e6",
-   "source": "news-horror-exhibit-kansai",
-   "source_name": "ニュース: 関西のホラー展示",
-   "genre": "アート・展示",
-   "title": "記憶汚染展(大阪)(大阪府)の情報 - ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GTXU5ZUZuNmZpVmJwWjNYYklQczJUODgyT2duTDFqQ1RXQ3ZwNFV5eGprOFEwaEhSLVRpUzduVDBWU1dxdF9jOXFvVWhlTW5GLXFib0ZVQkVxdkU?oc=5",
-   "published": "2026-11-02T17:55:09+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-25T05:05:30+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-horror-exhibit-kansai:0d0dd5c1b165",
-   "source": "news-horror-exhibit-kansai",
-   "source_name": "ニュース: 関西のホラー展示",
-   "genre": "アート・展示",
-   "title": "写真14/16｜体験型ホラー展覧会「残響シ念展」大阪・心斎橋パルコで、”音が生み出す恐怖”を体感 - ファッションプレス",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13MG9mMGF0UmlXeU9SSTB1Ym9VY01mSHZXYWJnWWJaUkhIdUN3QU4yY2dlTDdlc2puQVVnbldCWHNPOXVyemw3UW5DMlNGUnpfeTRNV2VIX3owNGs1WVhPWjNiSzlTMGtL?oc=5",
-   "published": "2026-11-11T04:58:27+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-25T05:05:30+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:a7ce52b585b4",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "「エヴァンゲリオン」30周年記念展、大阪会場に前田真宏の巨大壁面画が登場！松原秀典のドローイング作品もグッズ化 - アニメ！アニメ！",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UTkhVWjI0cnlwM0dUVldBdDBYeGNhazRJcEVNMlFXZGVONlZMQ0p4RWxsN2x2bWkxSkhIbV9mWmtVYWZHOUtScEwyTEhZMlZlcHF2TmJzSkJGaGZRMmRNVXVB?oc=5",
-   "published": "2026-11-21T18:00:03+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-25T05:05:30+09:00",
-   "baseline": false
-  },
-  {
-   "id": "nanagei:d7a76f4873ba",
-   "source": "nanagei",
-   "source_name": "第七藝術劇場 上映作品・イベント",
-   "genre": "映画",
-   "title": "--> 2/13(土)～19(金) 中国山地 牛と人風土記",
-   "url": "https://www.nanagei.com/mv/mv_n2233.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "nanagei:21a2e49b3ccb",
-   "source": "nanagei",
-   "source_name": "第七藝術劇場 上映作品・イベント",
-   "genre": "映画",
-   "title": "--> 12/19(土)～ アマゾン、精霊が宿る川",
-   "url": "https://www.nanagei.com/mv/mv_n2234.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "nanagei:6c5dee5e6814",
-   "source": "nanagei",
-   "source_name": "第七藝術劇場 上映作品・イベント",
-   "genre": "映画",
-   "title": "--> 1/16(土)・17(日) ＜シアターセブン 1/18(月)～＞ Feel/Unfeel フィール／アンフィール －感覚過敏と感じない社会",
-   "url": "https://www.nanagei.com/mv/mv_n2232.html",
-   "published": null,
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:f93783103a3a",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "【大阪城イルミナージュ2026】見どころ7選！大阪城が幻想的な光の世界に！おすすめ撮影スポットを紹介",
-   "url": "https://happyell.co.jp/osaka-illuminage2026",
-   "published": "2026-11-22T10:17:31+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:95779065a9ed",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "【アフター万博】夜空に巨大な太陽の塔が出現！15,000発の花火が大阪の夜空を黄金色に！「万博夜空がアートになる日2026」現地レポート",
-   "url": "https://happyell.co.jp/banpaku-yozora-art2026",
-   "published": "2026-11-22T11:56:38+09:00",
-   "first_seen": "2026-11-23T02:02:57+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
+   "last_seen": "2026-11-30T02:40:04+09:00",
    "baseline": false
   }
  ]
