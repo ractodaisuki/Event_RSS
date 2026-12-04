@@ -1,7 +1,127 @@
 {
- "generated_at": "2026-12-03T20:17:55+09:00",
+ "generated_at": "2026-12-05T02:52:18+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-anime:77dff6d9952c",
+   "source": "walker-kansai-anime",
+   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
+   "genre": "アニメ・マンガ",
+   "title": "RTAinbiim 京都下鴨オフ",
+   "url": "https://www.walkerplus.com/event/ar0726e626614/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-evangelion-kansai:01570d58a885",
+   "source": "news-evangelion-kansai",
+   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
+   "genre": "アニメ・マンガ",
+   "title": "【今週末イベント】屋内で楽しめる関西の12月5日・6日のおすすめイベント10選 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFUUg5MElfSnFFa09SckVsLWNlbXM3ZnloQnl3T0tMLTdWcW1QMW5aLVBITFRjN01MTzhBM0dNQVBSZWtqVnQ4bGFNRXBIai1jVU9tTFFGYm9LdGwwZFJwZzFMYzQ1NWIxWW5KZEtnd0tKTlpjVlZvRFd3?oc=5",
+   "published": "2026-12-03T19:42:13+09:00",
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:9010490e692d",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 笑福亭 喬路/桂 三実/ぴーひゃら（LIVE） 林家 染左/仲入り/桂 鯛蔵/ 露の 紫/桂 吉弥 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17431/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b2fbd12cd6a3",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 桂 源太/桂 弥太郎/ぴーひゃら（LIVE） 桂 阿か枝/仲入り/桂 小鯛/ 月亭 天使/桂 吉弥 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17429/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:0b21dc988415",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 桂 弥壱/桂 米輝/桂 ぽんぽ娘（メイド漫談） 桂 阿か枝/仲入り/桂 惣兵衛/ 露の 瑞/桂 吉弥 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17427/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:04fdcceecfb3",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 桂 弥壱/桂 三実/ぴーひゃら（LIVE） 林家 染左/仲入り/桂 佐ん吉/ 月亭 天使/桂 南天 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17430/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:73465d5807b1",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 桂 弥っこ/桂 米輝/桂 ぽんぽ娘（メイド漫談） 桂 阿か枝/仲入り/笑福亭 鉄瓶/ 露の 瑞/桂 吉弥 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17428/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b59392ca8a6d",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 桂 健枝郎/桂 吉弥/桂 三象（三象踊り） 桂 阿か枝/仲入り/桂 米之助/ 桂 三度/桂 南天 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17432/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:1ed46636ad5d",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂吉弥主任興行～ 開演前の一席 未定/ 月亭 柳正/桂 三度/桂 三象（三象踊り） 林家 染左/仲入り/桂 吉の丞/ 露の 紫/桂 吉弥 12/5（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17433/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:037018c0ba9f",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "吉弥うぇ～ぶ ふぇぶらりー 桂 吉弥 桂 弥太郎 桂 弥っこ 桂 弥壱 ※12/28（月）12：00より「チケットぴあ」でのチケット発売開始！ 開演：10時（開場9時30分） 料金：前売 2,000円 当日 2,300円 席種：指定席 お問い合わせ先：吉弥うぇ～ぶ事務局（さかいひろこworks内）（080-6675-3949）平日10:00～17:30 留守電対応の場合あり。 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。 神戸新開地・喜楽館にお越し下さるお客様へのお知らせとお願い（https://kobe-kirakukan.jp/new",
+   "url": "https://kobe-kirakukan.jp/performances/17422/",
+   "published": null,
+   "first_seen": "2026-12-05T02:52:18+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
+   "baseline": false
+  },
   {
    "id": "walker-kansai-movie:f445e03f892a",
    "source": "walker-kansai-movie",
@@ -11,7 +131,7 @@
    "url": "https://www.walkerplus.com/event/ar0726e626184/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -23,7 +143,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQTBRWVFUTF9iLS1MMHZURDdDMU5xbEJET2xaWTlMNkF5TThfcllRbjhKcU9yRUJ2UEZYRnpXNEpxNVIzWTY4TFhpTlpEbXFReWk3N1c5MElOLXVzbDBQSDMyYTdud3lIYjloMEduZUxQU2NzaFE?oc=5",
    "published": "2026-11-12T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -47,7 +167,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UC1VR3BWZkFNVVZwVVJIQ0lXeWtMUUNnblBFei1aUlhZNnp3WXduYmVkTnMxNi15SmlsOC1SZnBNZGxaUU1ESGgtMVh3LUNEb0swamVMNVJYNUZBbkI2VW13?oc=5",
    "published": "2026-12-02T17:30:03+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -59,7 +179,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeURoRDNFOGRHc1FSOEpORmJRYlY4QTU5blBUd2JSSWswd3M0c0dwQjZLaUlBTGlVM1ZHTDRCR0lZWmFEQjQyOVgwcENjajB4a013YUM2NkJpUU9GSXpvc0Q5ZmVMUVlVVjgtU3RWZEJ2TzVIdjE5OTNYQVQyY3lsTjllLTA2cHVzb1VKQzk0dU5IeWPSAY8BQVVfeXFMTl9XWTVrbEE5cy1tMVlHVHR5NEJMaERBUkVFeHRTWHdERWVDYkpLNWxydXVBSnZyX3VhQzZTZFRLUDdXeXNLVVczUmNPemJDajl0OXQzVkVCSnBNNU9VNnVEUnN1UU44ZnZ2NFlid2tzRGJUYTh6Y3ppd0ttcXVZRlhUcXphRjRwZU56NVJfNWc?oc=5",
    "published": "2026-11-21T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -71,7 +191,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDFuYkRvaUc2bDBxRHoybUxjTmlqa2dscl9Vbkh6elUxcDlIV1dTQVFxTXFWdVFGNFYxelNsLTN0NEZMSkdLaDI3M2FUNnhuYTl2YWo4XzJTdERfeXNiLVJYVnN3M0hIUlYybHJxN2tieGxNX0theERZWVVQNzNIek9uenBQTkRQakJVS1h3?oc=5",
    "published": "2026-11-20T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -83,7 +203,7 @@
    "url": "https://kintetsuartkan.jp/info/1282/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -119,7 +239,7 @@
    "url": "https://eiga.com/movie/107513/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -131,7 +251,7 @@
    "url": "https://eiga.com/movie/107512/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -143,7 +263,7 @@
    "url": "https://eiga.com/movie/107486/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -155,7 +275,7 @@
    "url": "https://eiga.com/movie/107511/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -227,7 +347,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtM2d5X1VCVXZWWlRFcFNmcktPRnVXbWhpclJHaGhmS1Nfb2ljUC1VSE1abDZEV2NuMXFUVWY1VVZXRHd3TGlGT0E2bFN4anV3?oc=5",
    "published": "2026-12-01T17:57:00+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -239,7 +359,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/126-1.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -251,7 +371,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/2025-8.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -263,7 +383,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/post.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -275,7 +395,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17267/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -287,7 +407,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17266/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -299,7 +419,7 @@
    "url": "https://kobe-kirakukan.jp/performances/16957/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -311,7 +431,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17358/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -323,7 +443,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17329/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -335,7 +455,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17413/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -527,7 +647,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e624655/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -599,7 +719,7 @@
    "url": "https://eiga.com/movie/104772/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -635,7 +755,7 @@
    "url": "https://eiga.com/movie/107373/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -659,7 +779,7 @@
    "url": "https://eiga.com/movie/106593/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -683,7 +803,7 @@
    "url": "https://eiga.com/movie/104530/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -695,7 +815,7 @@
    "url": "https://eiga.com/movie/106459/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -707,7 +827,7 @@
    "url": "https://eiga.com/movie/107006/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -719,7 +839,7 @@
    "url": "https://eiga.com/movie/107462/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -731,7 +851,7 @@
    "url": "https://eiga.com/movie/105485/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -743,7 +863,7 @@
    "url": "https://eiga.com/movie/107311/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -755,7 +875,7 @@
    "url": "https://eiga.com/movie/107284/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -767,7 +887,7 @@
    "url": "https://eiga.com/movie/106413/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -779,7 +899,7 @@
    "url": "https://eiga.com/movie/86565/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -803,7 +923,7 @@
    "url": "https://eiga.com/movie/106525/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -839,7 +959,7 @@
    "url": "https://eiga.com/movie/106826/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -851,7 +971,7 @@
    "url": "https://eiga.com/movie/107399/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -863,7 +983,7 @@
    "url": "https://eiga.com/movie/104923/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -887,7 +1007,7 @@
    "url": "https://eiga.com/movie/105347/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -911,7 +1031,7 @@
    "url": "https://eiga.com/movie/54361/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -923,7 +1043,7 @@
    "url": "https://eiga.com/movie/86382/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -935,7 +1055,7 @@
    "url": "https://eiga.com/movie/106839/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -959,7 +1079,7 @@
    "url": "https://eiga.com/movie/106822/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -971,7 +1091,7 @@
    "url": "https://eiga.com/movie/106741/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -983,7 +1103,7 @@
    "url": "https://eiga.com/movie/106625/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -995,7 +1115,7 @@
    "url": "https://eiga.com/movie/103055/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1007,7 +1127,7 @@
    "url": "https://eiga.com/movie/106264/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1019,7 +1139,7 @@
    "url": "https://eiga.com/movie/92665/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1031,7 +1151,7 @@
    "url": "https://eiga.com/movie/83451/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1043,7 +1163,7 @@
    "url": "https://eiga.com/movie/100158/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1055,7 +1175,7 @@
    "url": "https://eiga.com/movie/107202/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1067,7 +1187,7 @@
    "url": "https://eiga.com/movie/106901/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1103,7 +1223,7 @@
    "url": "https://eiga.com/movie/104889/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1115,7 +1235,7 @@
    "url": "https://eiga.com/movie/107110/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1127,7 +1247,7 @@
    "url": "https://eiga.com/movie/85381/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1139,7 +1259,7 @@
    "url": "https://eiga.com/movie/107397/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1151,7 +1271,7 @@
    "url": "https://eiga.com/movie/107159/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1163,7 +1283,7 @@
    "url": "https://eiga.com/movie/48629/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1199,7 +1319,7 @@
    "url": "https://eiga.com/movie/107157/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1223,7 +1343,7 @@
    "url": "https://eiga.com/movie/107434/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1235,7 +1355,7 @@
    "url": "https://eiga.com/movie/104778/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1247,7 +1367,7 @@
    "url": "https://eiga.com/movie/105854/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1271,7 +1391,7 @@
    "url": "https://eiga.com/movie/107348/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1283,7 +1403,7 @@
    "url": "https://eiga.com/movie/106626/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1295,7 +1415,7 @@
    "url": "https://eiga.com/movie/104895/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1307,7 +1427,7 @@
    "url": "https://eiga.com/movie/107158/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1319,7 +1439,7 @@
    "url": "https://eiga.com/movie/103733/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1331,7 +1451,7 @@
    "url": "https://eiga.com/movie/107265/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1343,7 +1463,7 @@
    "url": "https://eiga.com/movie/107448/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1391,7 +1511,7 @@
    "url": "https://eiga.com/movie/104414/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1403,7 +1523,7 @@
    "url": "https://eiga.com/movie/105450/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1415,7 +1535,7 @@
    "url": "https://eiga.com/movie/107160/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1427,7 +1547,7 @@
    "url": "https://eiga.com/movie/104212/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1439,7 +1559,7 @@
    "url": "https://eiga.com/movie/106783/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1451,7 +1571,7 @@
    "url": "https://eiga.com/movie/106814/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1475,7 +1595,7 @@
    "url": "https://eiga.com/movie/103726/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1499,7 +1619,7 @@
    "url": "https://eiga.com/movie/97593/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1523,7 +1643,7 @@
    "url": "https://eiga.com/movie/34602/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1535,7 +1655,7 @@
    "url": "https://eiga.com/movie/107203/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1547,7 +1667,7 @@
    "url": "https://eiga.com/movie/105868/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1571,7 +1691,7 @@
    "url": "https://eiga.com/movie/107341/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1583,7 +1703,7 @@
    "url": "https://eiga.com/movie/107400/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1607,7 +1727,7 @@
    "url": "https://eiga.com/movie/103488/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1619,7 +1739,7 @@
    "url": "https://eiga.com/movie/107452/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1631,7 +1751,7 @@
    "url": "https://eiga.com/movie/107011/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1643,7 +1763,7 @@
    "url": "https://eiga.com/movie/106060/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1679,7 +1799,7 @@
    "url": "https://eiga.com/movie/106338/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1691,7 +1811,7 @@
    "url": "https://eiga.com/movie/107207/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1715,7 +1835,7 @@
    "url": "https://eiga.com/movie/101569/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1739,7 +1859,7 @@
    "url": "https://eiga.com/movie/106833/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1751,7 +1871,7 @@
    "url": "https://eiga.com/movie/107205/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1763,7 +1883,7 @@
    "url": "https://eiga.com/movie/106662/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1775,7 +1895,7 @@
    "url": "https://eiga.com/movie/105889/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1787,7 +1907,7 @@
    "url": "https://eiga.com/movie/106830/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1811,7 +1931,7 @@
    "url": "https://www.akaboo.jp/event/",
    "published": null,
    "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1823,7 +1943,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e623078/",
    "published": null,
    "first_seen": "2026-11-30T02:40:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1835,7 +1955,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e610501/",
    "published": null,
    "first_seen": "2026-11-30T02:40:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1883,7 +2003,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e623818/",
    "published": null,
    "first_seen": "2026-11-30T02:40:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1919,7 +2039,7 @@
    "url": "https://www.nanagei.com/mv/mv_n2235.html",
    "published": null,
    "first_seen": "2026-11-30T02:40:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1931,7 +2051,7 @@
    "url": "https://aoboo.jp/",
    "published": null,
    "first_seen": "2026-11-30T02:40:04+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1943,7 +2063,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e623344/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1955,7 +2075,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e625953/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1967,7 +2087,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1Jhd1ZWcFdTWFRZMTljRUVKUVo0NmJrRU9CU0FXbXVpWWgxblBtV2E4d0VrUHd1ODFrU21qcjJVR2Fla0txUzM1dk9nQm5OdTVKWDI3VTl6WDI5R3ViWTFOdTlsNDVGTWxPQ0hNUWtTRGZOTzA0THBFX2ZDQWM?oc=5",
    "published": "2026-11-28T10:30:00+09:00",
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1979,7 +2099,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17392/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -1991,7 +2111,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17393/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2003,7 +2123,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17394/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2015,7 +2135,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17395/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2027,7 +2147,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17396/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2039,7 +2159,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17398/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2051,7 +2171,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17397/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2063,7 +2183,7 @@
    "url": "https://kintetsuartkan.jp/info/1274/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2075,7 +2195,7 @@
    "url": "https://kintetsuartkan.jp/info/1246/",
    "published": null,
    "first_seen": "2026-11-29T02:28:22+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2123,7 +2243,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/11/1114-14-2.html",
    "published": null,
    "first_seen": "2026-11-28T03:50:44+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
+   "last_seen": "2026-12-05T02:52:18+09:00",
    "baseline": false
   },
   {
@@ -2136,186 +2256,6 @@
    "published": "2026-11-20T16:19:00+09:00",
    "first_seen": "2026-11-28T03:50:44+09:00",
    "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:3744fdb37399",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "記憶汚染展(大阪)",
-   "url": "https://www.walkerplus.com/event/ar0727e619806/",
-   "published": null,
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-movie:3744fdb37399",
-   "source": "walker-kansai-movie",
-   "source_name": "ウォーカープラス 関西 映画イベント",
-   "genre": "映画",
-   "title": "記憶汚染展(大阪)",
-   "url": "https://www.walkerplus.com/event/ar0727e619806/",
-   "published": null,
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-anime:3744fdb37399",
-   "source": "walker-kansai-anime",
-   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
-   "genre": "アニメ・マンガ",
-   "title": "記憶汚染展(大阪)",
-   "url": "https://www.walkerplus.com/event/ar0727e619806/",
-   "published": null,
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-jukyunin-live:5cf3fe86147a",
-   "source": "news-jukyunin-live",
-   "source_name": "ニュース: 十九人 の公演",
-   "genre": "お笑い",
-   "title": "ビスケットブラザーズ、キングオブコント優勝後の苦難を告白！凱旋ライブの観客はわずか19人!? - エンタのおはなし",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1dXhoMGowRnc2N2gtVlBIeG1qVmxBMmRrMmREV2J1X2NrMmMySlo0UnBudzVfMlhwWU1sdnNrT3NZN0xTWG9iODJ3Yw?oc=5",
-   "published": "2026-11-26T12:20:32+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-29T02:28:22+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:f06fb13ded74",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "好評開催中の30周年記念展「ALL OF EVANGELION」大阪会場に追加情報！前田真宏氏の巨大壁面画初公開＆松原秀典氏在廊ドローイング作品のグッズを新たに発売 - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYm1CSVFJQmZZQ2Jfb19wa2JOdzIyMUNRc3g0bWVPZUlOWk5QV2VkXzJZWFg3LUZPU21ud0lUMldWZ09XcDFUNGlxNnlQUjBnSGRORm01MVphbmN5UEx2ZA?oc=5",
-   "published": "2026-11-18T14:00:00+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:26e52c3f1c1a",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "エヴァ30周年記念展「ALL OF - ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hNk1nMVRuN1hSbEhZSTJEbGUyYTdsaDVfcVBvOU93QXNNMVFBZ2Y3T1ZwaEU1RTczNWlrUFcwOFN5dWFwM3NhRGYxRjlOSkN1NkpwWQ?oc=5",
-   "published": "2026-11-21T18:30:35+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-11-28T03:50:44+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:24644b5a616a",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "１２・１１「タイタンライブ」キンタロー。が初出演 や団、ダウ９００００、ストレッチーズもゲスト - 東スポWEB",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZTdFWWtVb01tNzAydk9YYjlMTVFoeXZlVnVnZWhRYjRjTEhoNVg1QU9vdDV5R1ZuZ3RNbXJyTmRfMGhDbXJiM0p2VVo4Q2N3Z2ZGSnRsN2FRZ0ht?oc=5",
-   "published": "2026-11-19T20:24:00+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:cf977af34a7b",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "１２・１１「タイタンライブ」キンタロー。が初出演 や団、ダウ９００００、ストレッチーズもゲスト - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1ZmMzWVZ3ZGxtN3pwWEVlejJzbFJrMlpmRmZyS0FVcmxSbE1NWGVSWjVpMGNVUWkycm5BUnBLdExCLUx0SW16VkN3Wlg3TnJHZ1ctcVJrMUV2U1RWMEhUbi12TWZzQlpFZm03dlpKa9IBdEFVX3lxTE81b1NPQ1NsVXozYzBYakYxclFvNmFYbVoycUlJN3RPS1FJcEhjdllxUVFSTHMySmxIYmV4N1pieklMcWU1Y0Z6N0tQVTlnUlRxYzltMnRtbFlBX0YtbldQZ09wUllwUTlFblBCaHNaOTNyS3hJ?oc=5",
-   "published": "2026-11-19T20:29:31+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:cb386f6df338",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "１２・１１「タイタンライブ」キンタロー。が初出演 や団、ダウ９００００、ストレッチーズもゲスト (東スポWEB) - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1ZKMG16VnBwWEc2cnFWNmp2aUxFSXIyYWNIUVJSXzZrWXhRODE1bHFYQ0s0Q0lIa2MzWTFUTHJQb1ltcURBUXR2dGxCZEp1QlNCNzd6bTExTE5rZ0QtMnZkbDNGR0JDZW1wMWpmMkJ6WDJwS2duSnBYdVBQU1kyR2hFNW0tVkJlS2hLR0ln?oc=5",
-   "published": "2026-11-19T22:22:59+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:8e881e7bae8e",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "「タイタンライブ」キンタロー。とや団が初出演 ダウ90000とストレッチーズもゲスト（お笑いナタリー） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZmMyejFoYWtleHBwX0xyamMySWsxM2swaFBNTGJ6Ym9iS21Kc3VPMkZYVThDVVVHODRWNjNRX3NsblU0ejJ3LUpLV3M3NGUtc180U1VDeXcyYWlZekJSUVg0QWRfVzNSbDkyejcwUmMyOWl1Y3pYak5tZEpkTUE?oc=5",
-   "published": "2026-11-19T18:00:48+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-01T07:21:24+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:ec3e351560cf",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "「タイタンライブ」キンタロー。とや団が初出演 ダウ90000とストレッチーズもゲスト (お笑いナタリー) - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEUteldkejlqekI5UG00UzZsY0hMbDluRVdaY3daMFFfYk04RU5semVaVDBWNTRDN3AtaFh5YlNRQWduQnJWckdOX00zcVR4ZDVfaG45WTFWa3QxdXowSXkwVHJJUE1ZbHVDeUdSTjdaVVlnZGpnZUZDd2M5N05QZ2ZGRjBaRXFEZW5ySmF3?oc=5",
-   "published": "2026-11-19T18:00:48+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:fa2dda051351",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "12・11タイタンライブ や団とキンタロー。が初登場 ダウ90000、ストレッチーズも - 日刊スポーツ",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85SWFVdW1zTWZIaWVFbzl0RzJBUkpHd29LSFpHaklldjg0MnI4bDhvOW9ZaVZ6M0tpUnpZdy11SFdRUUY1VW1aWmptZFFERWdHN1NucG40VTVRVEw3cGpMUGFlRS12bjhsNG1mSWV2R1YyNzlXMUtv0gF_QVVfeXFMTzJfNjRsdE16YnVoWF9yTlVERzdMcEw1aWZGMU92bHhhRVk1WjFqckpYUzR5Q3VtOE0wZDBGZmQzX3dNYlAwT213ak96cXJlRmJTeWU2WnhBRjkyeG1EU2lsN3lNb0NPSUQ1S1dWYnRweEVzWFhjdkpJeG5oUnRNcw?oc=5",
-   "published": "2026-11-19T18:01:00+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "manzaigekijyo:66255bbfd47c",
-   "source": "manzaigekijyo",
-   "source_name": "よしもと漫才劇場 お知らせ",
-   "genre": "お笑い",
-   "title": "2026年11月26日 【公演順入れ替え・公演時間変更のお知らせ】1/27(水)『漫才劇場ワンナイトツー...",
-   "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/11/127-1.html",
-   "published": null,
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:d9a5d2e9fa4a",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "大阪限定ガンダムグッズに注目！STRICT-G ルクアサウス店の内覧会レポート",
-   "url": "https://happyell.co.jp/strict-g-lucua-osaka2026",
-   "published": "2026-11-26T13:10:58+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-01T07:21:24+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:4ab53db062a8",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "【神戸須磨シーワールド】ひかりのスマシー2026を先行体験！スマホが光るイルカショーや幻想的な夜の水族館へ",
-   "url": "https://happyell.co.jp/sumasea-christmas2026",
-   "published": "2026-11-26T15:26:50+09:00",
-   "first_seen": "2026-11-27T03:56:39+09:00",
-   "last_seen": "2026-12-01T07:21:24+09:00",
    "baseline": false
   }
  ]
