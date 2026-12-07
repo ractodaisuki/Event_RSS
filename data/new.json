@@ -1,7 +1,163 @@
 {
- "generated_at": "2026-12-07T02:47:07+09:00",
+ "generated_at": "2026-12-08T07:43:32+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-owarai:2c0fbb0ce6ef",
+   "source": "walker-kansai-owarai",
+   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
+   "genre": "お笑い",
+   "title": "神田松麻呂 日本縦断講談会 ～赤穂義士伝編～（大阪）",
+   "url": "https://www.walkerplus.com/event/ar0727e614158/",
+   "published": null,
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-owarai:2fe8c6c0206c",
+   "source": "walker-kansai-owarai",
+   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
+   "genre": "お笑い",
+   "title": "今年も人気落語家が「ながはま寄席」に登場",
+   "url": "https://www.walkerplus.com/event/ar0725e622767/",
+   "published": null,
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-anime:e6f859b55d39",
+   "source": "walker-kansai-anime",
+   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
+   "genre": "アニメ・マンガ",
+   "title": "ドラゴンクエスト40周年記念展『ドラゴンクエスト the DIVE -まだ見ぬ冒険の舞台へ-』大阪開催",
+   "url": "https://www.walkerplus.com/event/ar0727e622558/",
+   "published": null,
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "oaff:eee13936f2b1",
+   "source": "oaff",
+   "source_name": "大阪アジアン映画祭",
+   "genre": "映画",
+   "title": "映画字幕翻訳講座2027 in 大阪大学箕面キャンパス",
+   "url": "https://oaff.jp/programs/subtitles2027/",
+   "published": "2026-12-07T08:00:00+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-jukyunin-live:926268da2f23",
+   "source": "news-jukyunin-live",
+   "source_name": "ニュース: 十九人 の公演",
+   "genre": "お笑い",
+   "title": "沖縄2DAYSイベントにジョックロック、ラブレターズ、友田オレ、今夜も星が綺麗、十九人ら集結 - ナタリー",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXR0VLSTNBYUNpN3FkVlNtRWp2X0VHb09nM3pnN09kRFAyMlFFeXJlX0dEY1VNN3NUZ1BidC1FaFBaaWM1Uk9hSzRyR2lNUQ?oc=5",
+   "published": "2026-12-07T20:00:00+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-horror-exhibit-kansai:366a97e38d6e",
+   "source": "news-horror-exhibit-kansai",
+   "source_name": "ニュース: 関西のホラー展示",
+   "genre": "アート・展示",
+   "title": "「Re:ホラーにふれる展」東京ドームシティで、怖いを“見る・撮る・触る”映画美術の体験型展示 [ページ2 / 全2ページ] - ファッションプレス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qX0tDcDdyVERiNnU2cTZ6clN4M2Y1U2k3REJrMlhUeHcwSFFGZGxVVVFCNnUtaGNoaUNQTVdNc0I0VExJbTBfemRjRFdJM2o2WVIweTh3?oc=5",
+   "published": "2026-12-04T00:57:46+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-evangelion-kansai:9e0a78ce504c",
+   "source": "news-evangelion-kansai",
+   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
+   "genre": "アニメ・マンガ",
+   "title": "【今週末イベント】屋内で楽しめる関西の12月5日・6日のおすすめイベント10選 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YNGpQVERJdnAyQVVWd045RTF2QW1WcU1rNzcxMllHV0l6U3poT0lOTzg0RzVLdWdGcHZ6ajZETnM1MWMzMWRhdXppdmp0NFliOFo5TA?oc=5",
+   "published": "2026-12-03T19:42:13+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-evangelion-kansai:cd5f8123f726",
+   "source": "news-evangelion-kansai",
+   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
+   "genre": "アニメ・マンガ",
+   "title": "【RADIO EVA】大阪エリア エヴァ関連3拠点 周遊キャンペーン開催中！！ - エヴァ・インフォメーション",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5nSVAwV3lOT1dFanFJYnc1eGdLenZJcHM4ZzloNUtQS3NQRnlibXN5cGhheWI0R3IzVmF5YTdWcF9ZVDQ?oc=5",
+   "published": "2026-11-21T17:00:00+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:7d262cabaa2a",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "１２・１１「タイタンライブ」キンタロー。が初出演 や団、ダウ９００００、ストレッチーズもゲスト - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBYTV3a2dIRUdDdkZBTkJZajQxT3NJSU1NRWVnQVFLaU9FZ1hGUm1SclJLQUhIUm9DU0FNcFFzZ1pNemxfZ2pYX3pEai00YWJzVElRTHVROVM0ZExOUTk1eTJ3bTNsLU9YblJxQ3dn?oc=5",
+   "published": "2026-11-19T17:00:00+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:25ff844061ad",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000蓮見翔らによる新作コントライブが10月28日に銀座ブロッサムで開催へ - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yUTNSWkExMy1sNmJaTXpVUWxCR1pqZmQyU2NRbDM1M2VqZnFSTWtrOWFhVUNpWHdyRzZ3cnlTbFctakMteFE?oc=5",
+   "published": "2026-11-11T22:02:23+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:dd112d346f31",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "【大阪・梅田】レゴ®ストアがLUCUA SOUTHにオープン！大阪城のモザイク展示や自分だけのミニフィギュア作りも！",
+   "url": "https://happyell.co.jp/lego-lucua",
+   "published": "2026-12-07T10:21:24+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:10e538fe0d33",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "【アフター万博】くら寿司にミャクミャクが登場！限定寿司皿2種類とコラボグルメを楽しもう",
+   "url": "https://happyell.co.jp/kurasushi-myaku-myaku2026",
+   "published": "2026-12-07T10:46:52+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
+  {
+   "id": "hanjotei:72dbfaa5a272",
+   "source": "hanjotei",
+   "source_name": "天満天神繁昌亭 公演",
+   "genre": "お笑い",
+   "title": "第130回 上方らくごカルテット",
+   "url": "https://www.hanjotei.jp/performances/night/65907/",
+   "published": "2027-02-24T23:58:20+09:00",
+   "first_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
+   "baseline": false
+  },
   {
    "id": "ngk:fb7a2409dd34",
    "source": "ngk",
@@ -11,7 +167,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/127-3.html",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -35,7 +191,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdFJqZmhUT25oREo1ZV8ydzYyR2ROdW96cVE3STctWjRkV1hxN2trTjJJM1ZHeXZYQUkwUVFqc1dESzZ2X3k5U1VCYUxkUQ?oc=5",
    "published": "2026-12-06T12:00:00+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -47,7 +203,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdFJqZmhUT25oREo1ZV8ydzYyR2ROdW96cVE3STctWjRkV1hxN2trTjJJM1ZHeXZYQUkwUVFqc1dESzZ2X3k5U1VCYUxkUQ?oc=5",
    "published": "2026-12-06T12:00:00+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -71,7 +227,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dkVvd01HN0ppRTFFV2IxQ056UVBjOU9TT05feGozdENsR2M2MjdJTl9MM2NhNXVSX0c5c01IRS1UZ2FWcGtuMzRvdW81Q2FmbFNCMlc3MWJrUjBUMHRra2VHcG1RTXc?oc=5",
    "published": "2026-12-05T15:38:52+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -83,7 +239,7 @@
    "url": "https://kintetsuartkan.jp/info/1249/",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -95,7 +251,7 @@
    "url": "https://kintetsuartkan.jp/info/1242/",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -119,7 +275,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65584/",
    "published": "2027-02-23T23:57:26+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -143,7 +299,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/1114-14.html",
    "published": null,
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -155,7 +311,7 @@
    "url": "https://kintetsuartkan.jp/info/1288/",
    "published": null,
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -167,7 +323,7 @@
    "url": "https://happyell.co.jp/kaneigyoko2026",
    "published": "2026-12-06T00:01:13+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -179,7 +335,7 @@
    "url": "https://happyell.co.jp/hirakata-park-sukiyaki2026",
    "published": "2026-12-03T22:34:36+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -191,7 +347,7 @@
    "url": "https://happyell.co.jp/gachagacha-expo-osaka2026",
    "published": "2026-12-05T09:30:51+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -203,7 +359,7 @@
    "url": "https://www.walkerplus.com/event/ar0726e626614/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -227,7 +383,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17431/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -239,7 +395,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17429/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -251,7 +407,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17427/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -263,7 +419,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17430/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -275,7 +431,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17428/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -287,7 +443,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17432/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -299,7 +455,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17433/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -311,7 +467,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17422/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -323,7 +479,7 @@
    "url": "https://www.walkerplus.com/event/ar0726e626184/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -335,7 +491,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQTBRWVFUTF9iLS1MMHZURDdDMU5xbEJET2xaWTlMNkF5TThfcllRbjhKcU9yRUJ2UEZYRnpXNEpxNVIzWTY4TFhpTlpEbXFReWk3N1c5MElOLXVzbDBQSDMyYTdud3lIYjloMEduZUxQU2NzaFE?oc=5",
    "published": "2026-11-12T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -347,7 +503,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEVBTkpoOWU2RXlUNjJRLTdsSzlBa0tKVmFqSWRqaXh3NUZoRWYyZ0d6VEVianhVa0dVQmRyTEJNeU5CV1ZQdnh2ZVQ3UlFoYnN6MFN0MllIY3h4UDJ5WlNSOUpoc3dzc2t4RGUzUUU1X2pjRU9Gc3BuU1dNR2U1VHJrc2NiY2ZIQkdOaVpB?oc=5",
    "published": "2026-11-28T10:30:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -359,7 +515,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UC1VR3BWZkFNVVZwVVJIQ0lXeWtMUUNnblBFei1aUlhZNnp3WXduYmVkTnMxNi15SmlsOC1SZnBNZGxaUU1ESGgtMVh3LUNEb0swamVMNVJYNUZBbkI2VW13?oc=5",
    "published": "2026-12-02T17:30:03+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -371,7 +527,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeURoRDNFOGRHc1FSOEpORmJRYlY4QTU5blBUd2JSSWswd3M0c0dwQjZLaUlBTGlVM1ZHTDRCR0lZWmFEQjQyOVgwcENjajB4a013YUM2NkJpUU9GSXpvc0Q5ZmVMUVlVVjgtU3RWZEJ2TzVIdjE5OTNYQVQyY3lsTjllLTA2cHVzb1VKQzk0dU5IeWPSAY8BQVVfeXFMTl9XWTVrbEE5cy1tMVlHVHR5NEJMaERBUkVFeHRTWHdERWVDYkpLNWxydXVBSnZyX3VhQzZTZFRLUDdXeXNLVVczUmNPemJDajl0OXQzVkVCSnBNNU9VNnVEUnN1UU44ZnZ2NFlid2tzRGJUYTh6Y3ppd0ttcXVZRlhUcXphRjRwZU56NVJfNWc?oc=5",
    "published": "2026-11-21T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -395,7 +551,7 @@
    "url": "https://kintetsuartkan.jp/info/1282/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -407,7 +563,7 @@
    "url": "https://happyell.co.jp/expo2027-pavilion-recommend",
    "published": "2026-12-03T16:24:08+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -419,7 +575,7 @@
    "url": "https://happyell.co.jp/haruhi-sos-expo-osaka2026",
    "published": "2026-12-03T19:39:49+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -431,7 +587,7 @@
    "url": "https://eiga.com/movie/107513/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -443,7 +599,7 @@
    "url": "https://eiga.com/movie/107512/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -455,7 +611,7 @@
    "url": "https://eiga.com/movie/107486/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -467,7 +623,7 @@
    "url": "https://eiga.com/movie/107511/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -539,7 +695,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtM2d5X1VCVXZWWlRFcFNmcktPRnVXbWhpclJHaGhmS1Nfb2ljUC1VSE1abDZEV2NuMXFUVWY1VVZXRHd3TGlGT0E2bFN4anV3?oc=5",
    "published": "2026-12-01T17:57:00+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -551,7 +707,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/126-1.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -563,7 +719,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/2025-8.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -575,7 +731,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/post.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -587,7 +743,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17267/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -599,7 +755,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17266/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -611,7 +767,7 @@
    "url": "https://kobe-kirakukan.jp/performances/16957/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -623,7 +779,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17358/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -635,7 +791,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17329/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -647,7 +803,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17413/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -659,7 +815,7 @@
    "url": "https://happyell.co.jp/godzilla-haku-minus-osaka",
    "published": "2026-12-01T18:28:09+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -695,7 +851,7 @@
    "url": "https://happyell.co.jp/square-enix-nexus-osaka",
    "published": "2026-12-01T19:51:39+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -707,7 +863,7 @@
    "url": "https://happyell.co.jp/nhk-character-shop-osaka",
    "published": "2026-12-02T07:00:30+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -719,7 +875,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65748/",
    "published": "2027-02-28T23:58:43+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -755,7 +911,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65617/",
    "published": "2027-02-26T23:57:07+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -767,7 +923,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65588/",
    "published": "2027-02-24T23:57:27+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -779,7 +935,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65605/",
    "published": "2027-02-28T23:57:19+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -791,7 +947,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65596/",
    "published": "2027-02-25T23:57:08+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -803,7 +959,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65602/",
    "published": "2027-02-27T23:57:29+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -815,7 +971,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65836/",
    "published": "2027-02-23T23:58:35+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   },
   {
@@ -827,1303 +983,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65770/",
    "published": "2027-02-25T23:58:22+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:fc621865cf3a",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "落語のまち・池田でアマチュア落語頂上決戦",
-   "url": "https://www.walkerplus.com/event/ar0727e624655/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-06T02:53:32+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-movie:a1e4769a0951",
-   "source": "walker-kansai-movie",
-   "source_name": "ウォーカープラス 関西 映画イベント",
-   "genre": "映画",
-   "title": "映画『夢みる小学校 完結編』上映会とこれからの教育・地域のつながりを考えるお話会",
-   "url": "https://www.walkerplus.com/event/ar0728e625653/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-01T07:21:24+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-evangelion-kansai:06c7013b82d1",
-   "source": "news-evangelion-kansai",
-   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
-   "genre": "アニメ・マンガ",
-   "title": "【大阪】『エヴァンゲリオン』前田真宏氏が描いた巨大壁面画、ひらパーで初公開へ 「30周年記念展」追加情報 - 山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BX0Y0bjdfY25mRTU2VjZsYXN5TnBGZlNWcXVVbUlQNmxVS0lOQnc0WWdKMS1lYWlEREYxZ3N6Q1pDeVpGakJ0ODlUTUlhQWplUG5sTDk4ZGQxRkdHOXNFNFdoV0p3eUZSRENYd1h4SQ?oc=5",
-   "published": "2026-11-18T17:00:00+09:00",
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:1337230418d4",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "横浜花博2027のミュージカル『Vibrant INOCHI』出演者・観覧方法！映像版と舞台版の違い",
-   "url": "https://happyell.co.jp/expo2027-vibrant-inochi",
-   "published": "2026-11-30T23:45:44+09:00",
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:a23bf04a2b8a",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "Sanrio Hello Stageが大阪・梅田に初登場！限定グッズ・整理券情報【ルクア サウス】",
-   "url": "https://happyell.co.jp/sanrio-hello-stage-osaka",
-   "published": "2026-11-30T16:06:28+09:00",
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:60461562359b",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "GREEN×EXPO 2027 夜のイベント！ナイトパレード・ライトアップ・夜おすすめの楽しみ方",
-   "url": "https://happyell.co.jp/greenexpo2027-night",
-   "published": "2026-11-30T21:03:27+09:00",
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:9664c6a6126b",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "風林火山",
-   "url": "https://eiga.com/movie/104772/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:fb9324760ca8",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "静かな友人",
-   "url": "https://eiga.com/movie/104402/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:9a6a30e29603",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "雨のエトランゼ",
-   "url": "https://eiga.com/movie/106586/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:ec8df9bc1272",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "阪神タイガース THE OFFICIAL MOVIE 2026 熱覇の記憶",
-   "url": "https://eiga.com/movie/107373/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:6170b496d815",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "銀行家未亡人を殺したのは誰なのか",
-   "url": "https://eiga.com/movie/107361/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:3dd2863453e1",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-   "url": "https://eiga.com/movie/106593/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:b8aa6ca6c8a9",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "超塑性変形",
-   "url": "https://eiga.com/movie/106983/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:065cd8f9499e",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "西海楽園",
-   "url": "https://eiga.com/movie/104530/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:2f63c0fa1cdf",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "薔薇の鎖",
-   "url": "https://eiga.com/movie/106459/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:36dc681000c9",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "羊の皮を着たケモノ",
-   "url": "https://eiga.com/movie/107006/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:042845a61589",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "知らない顔 隅田川にて",
-   "url": "https://eiga.com/movie/107462/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:03e6ce936912",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "真昼の蜘蛛隠れ",
-   "url": "https://eiga.com/movie/105485/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:be2901dde505",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "真ん中の男",
-   "url": "https://eiga.com/movie/107311/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:e785006fbbce",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "生存放棄 クワイエット・ライフ",
-   "url": "https://eiga.com/movie/107284/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:84039165165d",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "波の鼓動",
-   "url": "https://eiga.com/movie/106413/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:97693a82488c",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "文豪ストレイドッグス DEAD APPLE",
-   "url": "https://eiga.com/movie/86565/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7dea518d285f",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "或る女たらしの死",
-   "url": "https://eiga.com/movie/107310/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:0c7261d5d33e",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "恋する地球人 劇場特別版",
-   "url": "https://eiga.com/movie/106525/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:bad032b572bb",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "怪奇蒐集者（コレクター） THE MOVIE",
-   "url": "https://eiga.com/movie/107300/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:65aab6241031",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "彼女にあったら、よろしくと",
-   "url": "https://eiga.com/movie/106650/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:ffa38106f197",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "妖怪、化物をひろう",
-   "url": "https://eiga.com/movie/106826/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:f6cf60407539",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "史上最強のスピーチライター",
-   "url": "https://eiga.com/movie/107399/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:0ef682c7ddd5",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-   "url": "https://eiga.com/movie/104923/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:288406fe3221",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "劇場版 心配無用ノ介 天下御免",
-   "url": "https://eiga.com/movie/107404/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:77156c370382",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "劇場版 ブルーインパルスの空へ",
-   "url": "https://eiga.com/movie/105347/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7151cf246ea9",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "僕の狂ったフェミ彼女",
-   "url": "https://eiga.com/movie/105184/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-02T15:47:04+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:f80833238c1c",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "倫敦から来た男",
-   "url": "https://eiga.com/movie/54361/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:22a8fab32894",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/86382/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:52142f447594",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/106839/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:613129120bec",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/107055/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:82d402a6fa73",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/106822/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:8ab8f7e256b8",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/106741/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:9f4e110f6be0",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/106625/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:aa97899278bd",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "作品情報",
-   "url": "https://eiga.com/movie/103055/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:21b6572e6d79",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "人生を変えたコント",
-   "url": "https://eiga.com/movie/106264/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:b9aa12537f32",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "中島みゆき 夜会VOL.20「リトル・トーキョー」劇場版",
-   "url": "https://eiga.com/movie/92665/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:0c09d9bdc3fe",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "中島みゆき 夜会VOL.18 「橋の下のアルカディア」劇場版",
-   "url": "https://eiga.com/movie/83451/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:358967f5f24b",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "中島みゆき 劇場版 夜会の軌跡 1989～2002",
-   "url": "https://eiga.com/movie/100158/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:4b53174064c6",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "一八九五",
-   "url": "https://eiga.com/movie/107202/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:89fa20d29ae6",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "レニン 復讐の血戦",
-   "url": "https://eiga.com/movie/106901/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:189a60a54610",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "レイ・ガン",
-   "url": "https://eiga.com/movie/106414/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:c565d40bb8d9",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "リロ＆スクラッチ",
-   "url": "https://eiga.com/movie/106485/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:a3cf050e9b02",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ラスト・ソング・フォー・ユー 邂逅の浜辺",
-   "url": "https://eiga.com/movie/104889/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:449fe52b1635",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ミラ・ジョヴォヴィッチ in プロテクター",
-   "url": "https://eiga.com/movie/107110/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:fdda0cad1c86",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ポエトリーエンジェル",
-   "url": "https://eiga.com/movie/85381/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:b28289a7a756",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ペルマフロスト",
-   "url": "https://eiga.com/movie/107397/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:b862d190d6e9",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "プロクシーズ",
-   "url": "https://eiga.com/movie/107159/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:83e6e67f0593",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "フェイスレス",
-   "url": "https://eiga.com/movie/48629/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:c9ee22125fa9",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ピリオン",
-   "url": "https://eiga.com/movie/106574/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:d5f79f863d5b",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ビリーと魔法のはじまり",
-   "url": "https://eiga.com/movie/105290/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7d23b51c52da",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "バッド・デイ",
-   "url": "https://eiga.com/movie/107157/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:d04afb5bdc0d",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "バイオレント・ナイト2",
-   "url": "https://eiga.com/movie/106956/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7dafda16da5b",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ドンデコルテ THE MOVIE「人間、銀次。」ディレクターズ・カット版",
-   "url": "https://eiga.com/movie/107434/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:066041e3f7e8",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "トンネル 暗闇の中の太陽",
-   "url": "https://eiga.com/movie/104778/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:8823e948e9df",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "デューン 砂の惑星 PART3",
-   "url": "https://eiga.com/movie/105854/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:e2ab5499d26f",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "デイズド・アンド・クリスマス",
-   "url": "https://eiga.com/movie/107155/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-01T07:21:24+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:ca9900ed1426",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ダフィーのハンティング・シーズン",
-   "url": "https://eiga.com/movie/107348/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:6c53f21e8fec",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ジュマンジ オープンワールド",
-   "url": "https://eiga.com/movie/106626/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:ecf379155788",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ジュインはリンゴが嫌い",
-   "url": "https://eiga.com/movie/104895/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:46ae7242a634",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ジャン＝ミシェル・バスキア",
-   "url": "https://eiga.com/movie/107158/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7ea5b7b72df4",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "シークレット・エージェント",
-   "url": "https://eiga.com/movie/103733/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:4b027ef1ccc2",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "シークレッツ",
-   "url": "https://eiga.com/movie/107265/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:abfdfb16c918",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ザ・キングズ・トラスト 未来を拓く支援",
-   "url": "https://eiga.com/movie/107448/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:d8d3643bbf65",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "サンタクロースと魔法の袋",
-   "url": "https://eiga.com/movie/107302/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-01T07:21:24+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:4d000e7abd5a",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "コール＆レスポンス",
-   "url": "https://eiga.com/movie/106804/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:01a358040658",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "グレッグのダメ日記 にげだしたいよ！",
-   "url": "https://eiga.com/movie/107443/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:73137ca4b1c8",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "グラッツィア 大統領最後の散歩",
-   "url": "https://eiga.com/movie/104414/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:5d895661af1f",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "クロス・ミッション2",
-   "url": "https://eiga.com/movie/105450/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:a43dac72cc75",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ギミ・サム・シュガ ベーカリーの奇跡",
-   "url": "https://eiga.com/movie/107160/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:2f4a3c671b41",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "キャット・イン・ザ・ハット",
-   "url": "https://eiga.com/movie/104212/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:8b221a19622c",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "キミノオト",
-   "url": "https://eiga.com/movie/106783/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:5d9e57b2bade",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "キセキの第九",
-   "url": "https://eiga.com/movie/106814/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:eeb5aa86f252",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "イディオット・ガールズ・アンド・スクール・ゴースト スクール・アニバーサリー",
-   "url": "https://eiga.com/movie/107137/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:e88f012434ce",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "アルファ（原題）",
-   "url": "https://eiga.com/movie/103726/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:3340d24b5d27",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "アマデウス",
-   "url": "https://eiga.com/movie/42132/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:a523437d704c",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "アベンジャーズ ドゥームズデイ",
-   "url": "https://eiga.com/movie/97593/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:e789eb54f143",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "アイアン・メイデン バーニング・アンビション",
-   "url": "https://eiga.com/movie/106923/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:895e90328058",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "もっともあぶない刑事",
-   "url": "https://eiga.com/movie/34602/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:935ae7f33950",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "さよなら・再見",
-   "url": "https://eiga.com/movie/107203/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:f2fc7b4ee8e5",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "きみに贈る最強のうた",
-   "url": "https://eiga.com/movie/105868/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:170fb221d9d8",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "お姉ちゃんの翠くん",
-   "url": "https://eiga.com/movie/106273/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7fd374904bfb",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "VIVANT",
-   "url": "https://eiga.com/movie/107341/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:71cf154428a6",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "Untold 奇跡の逆転、ジャイアンツビクトリー",
-   "url": "https://eiga.com/movie/107400/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:9d6b0bc95297",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "THE COVER GIRL",
-   "url": "https://eiga.com/movie/107118/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7272d2131289",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "SUKIYAKI 上を向いて歩こう",
-   "url": "https://eiga.com/movie/103488/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:8386e81ba5be",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "SB19 Wakas at Simula: The Trilogy Concert Finale In Cinema",
-   "url": "https://eiga.com/movie/107452/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:e23842e9ccd6",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "OMAHA オマハ",
-   "url": "https://eiga.com/movie/107011/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:7a029481f947",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "NORMAL ノーマル",
-   "url": "https://eiga.com/movie/106060/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:6c0288927275",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "NOFX：40 Years of Fuckin’ Up",
-   "url": "https://eiga.com/movie/107002/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:0deec0a556ab",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "MOGWAI 星に音があったなら",
-   "url": "https://eiga.com/movie/107136/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:2a03dabaec51",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "METライブビューイング2026-27 ヴェルディ《マクベス》",
-   "url": "https://eiga.com/movie/106338/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:9ccc757dab8c",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "MARINES DOCUMENTARY 2026（仮題）",
-   "url": "https://eiga.com/movie/107207/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:f3d312c71cb1",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "KIZUNA",
-   "url": "https://eiga.com/movie/106457/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:61903bc8e749",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "KILLTUBE",
-   "url": "https://eiga.com/movie/101569/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:0f9f3506b7be",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "HOLE ホール 呼び戻したら、戻れない",
-   "url": "https://eiga.com/movie/106807/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:463d709baa01",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "HAWKS THE MOVIE 2026",
-   "url": "https://eiga.com/movie/106833/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:2c3b2a6b45bb",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "Feel/Unfeel フィール／アンフィール 感覚過敏と感じない社会",
-   "url": "https://eiga.com/movie/107205/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:da174176bbfe",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "ENROUTE エンルート",
-   "url": "https://eiga.com/movie/106662/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:ba8ebb1fde4d",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "BYE BYE LOVE 探偵はBARにいる",
-   "url": "https://eiga.com/movie/105889/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:247aa448f09d",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "5 嵐という時間",
-   "url": "https://eiga.com/movie/106830/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "eiga-coming:851f0a62d59f",
-   "source": "eiga-coming",
-   "source_name": "映画.com 公開予定",
-   "genre": "映画",
-   "title": "14th 憲法修正第14条",
-   "url": "https://eiga.com/movie/107156/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "akaboo-event:277172d284c4",
-   "source": "akaboo-event",
-   "source_name": "赤ブーブー通信社 イベント一覧（COMIC CITY 大阪など）",
-   "genre": "アニメ・マンガ",
-   "title": "赤ブーブー通信社 イベント一覧（COMIC CITY 大阪など） のページが更新されました",
-   "url": "https://www.akaboo.jp/event/",
-   "published": null,
-   "first_seen": "2026-12-01T07:21:24+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-08T07:43:32+09:00",
    "baseline": false
   }
  ]
