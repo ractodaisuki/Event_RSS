@@ -1,7 +1,139 @@
 {
- "generated_at": "2026-12-08T07:43:32+09:00",
+ "generated_at": "2026-12-09T06:17:35+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-anime:18b68e28c858",
+   "source": "walker-kansai-anime",
+   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
+   "genre": "アニメ・マンガ",
+   "title": "アニメーション 呪術廻戦展「懐玉・玉折」「渋谷事変」(兵庫)",
+   "url": "https://www.walkerplus.com/event/ar0728e622556/",
+   "published": null,
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-evangelion-kansai:c721ae4730dc",
+   "source": "news-evangelion-kansai",
+   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
+   "genre": "アニメ・マンガ",
+   "title": "【今週末イベント】屋内で楽しめる関西の12月5日・6日のおすすめイベント10選（ウォーカープラス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hN2dCY194eVBKSkVORXdEWVZqNDAzU2l6QUxscnZIcUVmYWt2ZVNCV2ZLak9mXzRSN1duZ1R6ZmR2S1dfUjJpaWhZMHFtRFIyQ2hsZkhWbnE0QzY5cTZEQzUtcUUxWHI5Z1djaFIxV2FRX0JnTEltM2ZhYktGbG8?oc=5",
+   "published": "2026-12-03T19:30:00+09:00",
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:3a91768d2b42",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000園田の単独ライブ再び 蓮見、友田オレ、惹女香花、リンドバーグ舛谷が見届ける（お笑いナタリー） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeHRiT0VmZFd2NUQ1bmFNRmpzYThSS290eFZITk9UVlFKa3ZzWldRWDNyYzlSbUZZOFFvWU54a2plaGo3TG5uSW4zbVNkNllBdklOamp2WHNSOTBybTBmS0xmU1J0MXFtMEE0WjdaSE5BUTJPU2hvd29zaENNeWh0eUl3VjFFV19SMjJUaGxR?oc=5",
+   "published": "2026-12-08T18:00:49+09:00",
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:fe23d72b65a5",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000園田の単独ライブ再び 蓮見、友田オレ、惹女香花、リンドバーグ舛谷が見届ける (お笑いナタリー) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU16T2V0SVRnTTM3MXhaei1BVG5ST0pPY3R1STlURFFEYWNDYUczVDdpa3pSUzJ5Wlk1Qk1FT3Y0YmVZU0hBUG1YQThyS2I4SUxJdmthRXNUMHIyakg5Tlk3X3lFejVQQlJ3dW5yQ1ZPd0d3WTlobnNDVFJRZmNYcWptRmRMQlBsQWUtRkFR?oc=5",
+   "published": "2026-12-08T18:33:06+09:00",
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:847f0cd79bda",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "喜楽館 元気寄席 笑福亭 喬明 林家 愛染 桂 三若 中入 桂 あやめ ※発売日12月11日（金） 12:00よりチケット発売開始！！ ※元気寄席は収録を行い、後日『おうちで元気寄席』として配信致します。 お客様の大きな笑い声を、おうちでご覧の皆様にもお届けください。 開演：18時30分（開場18時） 料金：前売 1,500円 当日 1,800円 席種：自由席（整理番号なし） お問い合わせ先：神戸新開地・喜楽館（078-335-7088） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。",
+   "url": "https://kobe-kirakukan.jp/performances/17450/",
+   "published": null,
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:d8f8ebc29752",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "喜楽館 元気寄席 桂 弥壱 露の 新幸 桂 力造 中入 桂 九雀 ※発売日12月11日（金） 12:00よりチケット発売開始！！ ※元気寄席は収録を行い、後日『おうちで元気寄席』として配信致します。 お客様の大きな笑い声を、おうちでご覧の皆様にもお届けください。 開演：18時30分（開場18時） 料金：前売 1,500円 当日 1,800円 席種：自由席（整理番号なし） お問い合わせ先：神戸新開地・喜楽館（078-335-7088） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。",
+   "url": "https://kobe-kirakukan.jp/performances/17451/",
+   "published": null,
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b654c1c4d004",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "喜楽館 元気寄席 桂 九寿玉 笑福亭 笑助 笑福亭 遊喬 中入 桂 春若 ※発売日12月11日（金） 12:00よりチケット発売開始！！ ※元気寄席は収録を行い、後日『おうちで元気寄席』として配信致します。 お客様の大きな笑い声を、おうちでご覧の皆様にもお届けください。 開演：18時30分（開場18時） 料金：前売 1,500円 当日 1,800円 席種：自由席（整理番号なし） お問い合わせ先：神戸新開地・喜楽館（078-335-7088） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。",
+   "url": "https://kobe-kirakukan.jp/performances/17452/",
+   "published": null,
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:27085182620d",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "喜楽館 元気寄席 月亭 柳正 月亭 遊真 笑福亭 銀瓶 中入 桂 坊枝 ※発売日12月11日（金） 12:00よりチケット発売開始！！ ※元気寄席は収録を行い、後日『おうちで元気寄席』として配信致します。 お客様の大きな笑い声を、おうちでご覧の皆様にもお届けください。 開演：18時30分（開場18時） 料金：前売 1,500円 当日 1,800円 席種：自由席（整理番号なし） お問い合わせ先：神戸新開地・喜楽館（078-335-7088） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。",
+   "url": "https://kobe-kirakukan.jp/performances/17448/",
+   "published": null,
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:f37cdbd34311",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "【大阪・海遊館】9年ぶりにラッコが帰ってきた！アラスカからやってきた4頭のラッコに会ってきました",
+   "url": "https://happyell.co.jp/kaiyukan-rakko",
+   "published": "2026-12-08T07:57:58+09:00",
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:6ffe4d37a867",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "【アフター万博】天王寺動物園にミャクミャクがやってきた！モニュメント「いらっしゃい」の除幕式」レポート！",
+   "url": "https://happyell.co.jp/tennoji-zoo2026",
+   "published": "2026-12-08T13:33:21+09:00",
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
+  {
+   "id": "gengaten-kinki:6a8ab03242fe",
+   "source": "gengaten-kinki",
+   "source_name": "原画展.info 近畿",
+   "genre": "アニメ・マンガ",
+   "title": "【東京】高橋和希原画展 YU-GI-OH! ART WORKS：2026年12月12日（土）- 2027年2月21日（日） 2026.09.01",
+   "url": "https://gengaten.info/2026/09/11360/",
+   "published": null,
+   "first_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
+   "baseline": false
+  },
   {
    "id": "walker-kansai-owarai:2c0fbb0ce6ef",
    "source": "walker-kansai-owarai",
@@ -11,7 +143,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e614158/",
    "published": null,
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -23,7 +155,7 @@
    "url": "https://www.walkerplus.com/event/ar0725e622767/",
    "published": null,
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -35,7 +167,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e622558/",
    "published": null,
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -47,7 +179,7 @@
    "url": "https://oaff.jp/programs/subtitles2027/",
    "published": "2026-12-07T08:00:00+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -59,7 +191,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXR0VLSTNBYUNpN3FkVlNtRWp2X0VHb09nM3pnN09kRFAyMlFFeXJlX0dEY1VNN3NUZ1BidC1FaFBaaWM1Uk9hSzRyR2lNUQ?oc=5",
    "published": "2026-12-07T20:00:00+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -71,7 +203,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qX0tDcDdyVERiNnU2cTZ6clN4M2Y1U2k3REJrMlhUeHcwSFFGZGxVVVFCNnUtaGNoaUNQTVdNc0I0VExJbTBfemRjRFdJM2o2WVIweTh3?oc=5",
    "published": "2026-12-04T00:57:46+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -95,7 +227,7 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5nSVAwV3lOT1dFanFJYnc1eGdLenZJcHM4ZzloNUtQS3NQRnlibXN5cGhheWI0R3IzVmF5YTdWcF9ZVDQ?oc=5",
    "published": "2026-11-21T17:00:00+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -119,7 +251,7 @@
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yUTNSWkExMy1sNmJaTXpVUWxCR1pqZmQyU2NRbDM1M2VqZnFSTWtrOWFhVUNpWHdyRzZ3cnlTbFctakMteFE?oc=5",
    "published": "2026-11-11T22:02:23+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -131,7 +263,7 @@
    "url": "https://happyell.co.jp/lego-lucua",
    "published": "2026-12-07T10:21:24+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -143,7 +275,7 @@
    "url": "https://happyell.co.jp/kurasushi-myaku-myaku2026",
    "published": "2026-12-07T10:46:52+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -155,7 +287,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65907/",
    "published": "2027-02-24T23:58:20+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -167,7 +299,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/127-3.html",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -191,7 +323,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdFJqZmhUT25oREo1ZV8ydzYyR2ROdW96cVE3STctWjRkV1hxN2trTjJJM1ZHeXZYQUkwUVFqc1dESzZ2X3k5U1VCYUxkUQ?oc=5",
    "published": "2026-12-06T12:00:00+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -203,7 +335,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdFJqZmhUT25oREo1ZV8ydzYyR2ROdW96cVE3STctWjRkV1hxN2trTjJJM1ZHeXZYQUkwUVFqc1dESzZ2X3k5U1VCYUxkUQ?oc=5",
    "published": "2026-12-06T12:00:00+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -227,7 +359,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dkVvd01HN0ppRTFFV2IxQ056UVBjOU9TT05feGozdENsR2M2MjdJTl9MM2NhNXVSX0c5c01IRS1UZ2FWcGtuMzRvdW81Q2FmbFNCMlc3MWJrUjBUMHRra2VHcG1RTXc?oc=5",
    "published": "2026-12-05T15:38:52+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -239,7 +371,7 @@
    "url": "https://kintetsuartkan.jp/info/1249/",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -251,7 +383,7 @@
    "url": "https://kintetsuartkan.jp/info/1242/",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -275,7 +407,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65584/",
    "published": "2027-02-23T23:57:26+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -299,7 +431,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/1114-14.html",
    "published": null,
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -311,7 +443,7 @@
    "url": "https://kintetsuartkan.jp/info/1288/",
    "published": null,
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -323,7 +455,7 @@
    "url": "https://happyell.co.jp/kaneigyoko2026",
    "published": "2026-12-06T00:01:13+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -335,7 +467,7 @@
    "url": "https://happyell.co.jp/hirakata-park-sukiyaki2026",
    "published": "2026-12-03T22:34:36+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -347,7 +479,7 @@
    "url": "https://happyell.co.jp/gachagacha-expo-osaka2026",
    "published": "2026-12-05T09:30:51+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -383,7 +515,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17431/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -395,7 +527,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17429/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -407,7 +539,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17427/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -419,7 +551,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17430/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -431,7 +563,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17428/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -443,7 +575,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17432/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -455,7 +587,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17433/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -467,7 +599,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17422/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -479,7 +611,7 @@
    "url": "https://www.walkerplus.com/event/ar0726e626184/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -491,7 +623,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQTBRWVFUTF9iLS1MMHZURDdDMU5xbEJET2xaWTlMNkF5TThfcllRbjhKcU9yRUJ2UEZYRnpXNEpxNVIzWTY4TFhpTlpEbXFReWk3N1c5MElOLXVzbDBQSDMyYTdud3lIYjloMEduZUxQU2NzaFE?oc=5",
    "published": "2026-11-12T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -503,7 +635,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEVBTkpoOWU2RXlUNjJRLTdsSzlBa0tKVmFqSWRqaXh3NUZoRWYyZ0d6VEVianhVa0dVQmRyTEJNeU5CV1ZQdnh2ZVQ3UlFoYnN6MFN0MllIY3h4UDJ5WlNSOUpoc3dzc2t4RGUzUUU1X2pjRU9Gc3BuU1dNR2U1VHJrc2NiY2ZIQkdOaVpB?oc=5",
    "published": "2026-11-28T10:30:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -515,7 +647,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UC1VR3BWZkFNVVZwVVJIQ0lXeWtMUUNnblBFei1aUlhZNnp3WXduYmVkTnMxNi15SmlsOC1SZnBNZGxaUU1ESGgtMVh3LUNEb0swamVMNVJYNUZBbkI2VW13?oc=5",
    "published": "2026-12-02T17:30:03+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -527,7 +659,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeURoRDNFOGRHc1FSOEpORmJRYlY4QTU5blBUd2JSSWswd3M0c0dwQjZLaUlBTGlVM1ZHTDRCR0lZWmFEQjQyOVgwcENjajB4a013YUM2NkJpUU9GSXpvc0Q5ZmVMUVlVVjgtU3RWZEJ2TzVIdjE5OTNYQVQyY3lsTjllLTA2cHVzb1VKQzk0dU5IeWPSAY8BQVVfeXFMTl9XWTVrbEE5cy1tMVlHVHR5NEJMaERBUkVFeHRTWHdERWVDYkpLNWxydXVBSnZyX3VhQzZTZFRLUDdXeXNLVVczUmNPemJDajl0OXQzVkVCSnBNNU9VNnVEUnN1UU44ZnZ2NFlid2tzRGJUYTh6Y3ppd0ttcXVZRlhUcXphRjRwZU56NVJfNWc?oc=5",
    "published": "2026-11-21T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -551,7 +683,7 @@
    "url": "https://kintetsuartkan.jp/info/1282/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -563,7 +695,7 @@
    "url": "https://happyell.co.jp/expo2027-pavilion-recommend",
    "published": "2026-12-03T16:24:08+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -575,7 +707,7 @@
    "url": "https://happyell.co.jp/haruhi-sos-expo-osaka2026",
    "published": "2026-12-03T19:39:49+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -587,7 +719,7 @@
    "url": "https://eiga.com/movie/107513/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -599,7 +731,7 @@
    "url": "https://eiga.com/movie/107512/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -611,7 +743,7 @@
    "url": "https://eiga.com/movie/107486/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -623,7 +755,7 @@
    "url": "https://eiga.com/movie/107511/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -695,7 +827,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtM2d5X1VCVXZWWlRFcFNmcktPRnVXbWhpclJHaGhmS1Nfb2ljUC1VSE1abDZEV2NuMXFUVWY1VVZXRHd3TGlGT0E2bFN4anV3?oc=5",
    "published": "2026-12-01T17:57:00+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -707,7 +839,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/126-1.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -719,7 +851,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/2025-8.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -731,7 +863,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/post.html",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -743,7 +875,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17267/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -755,7 +887,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17266/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -767,7 +899,7 @@
    "url": "https://kobe-kirakukan.jp/performances/16957/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -779,7 +911,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17358/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -791,7 +923,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17329/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -803,7 +935,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17413/",
    "published": null,
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -863,7 +995,7 @@
    "url": "https://happyell.co.jp/nhk-character-shop-osaka",
    "published": "2026-12-02T07:00:30+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -875,7 +1007,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65748/",
    "published": "2027-02-28T23:58:43+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -911,7 +1043,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65617/",
    "published": "2027-02-26T23:57:07+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -923,7 +1055,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65588/",
    "published": "2027-02-24T23:57:27+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -935,7 +1067,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65605/",
    "published": "2027-02-28T23:57:19+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -947,7 +1079,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65596/",
    "published": "2027-02-25T23:57:08+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -959,7 +1091,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65602/",
    "published": "2027-02-27T23:57:29+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -971,7 +1103,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65836/",
    "published": "2027-02-23T23:58:35+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   },
   {
@@ -983,7 +1115,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65770/",
    "published": "2027-02-25T23:58:22+09:00",
    "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
+   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   }
  ]
