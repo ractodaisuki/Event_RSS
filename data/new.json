@@ -1,7 +1,331 @@
 {
- "generated_at": "2026-12-09T06:17:35+09:00",
+ "generated_at": "2026-12-10T08:59:33+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-anime:6f226c0f25a4",
+   "source": "walker-kansai-anime",
+   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
+   "genre": "アニメ・マンガ",
+   "title": "名探偵プリキュア！展 なぜ？謎?!インビテーション(大阪)",
+   "url": "https://www.walkerplus.com/event/ar0727e622557/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:0d0b88fb2c61",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "爆笑問題が11日の「タイタンシネマライブ」に出演 ゲストはや団、ダウ90000らで前売りの学割も好評 - サンスポ",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82OThQcUNFQVg0NWdZRWxzMGpHamxNbTRiN2dtVkFULU5iQWVOeUtFdVo0RWI2bm54U0VyUFhBVWlYZHVVS2tzX2FJSDZERUtweWZybDBsZzJuWGFqSjRqdEtIQldJUVFxdHVaQURzdjc0YmU0YkE?oc=5",
+   "published": "2026-12-09T17:32:04+09:00",
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:8d3c346dd0bc",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "「ライブ!!今月のお笑い5」ゲスト決定 昼の部にダウ90000蓮見、夜の部にさや香新山 - ナタリー",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pWXVGX0l5VTBMai1Ta0pMZHVlMkY4Z0pZVWhvelVMMEZ6ekxnTUhnd2VDYmNveFJobkNXYURZcXdZSTlXQVltZy10UlNWUQ?oc=5",
+   "published": "2026-12-09T12:00:00+09:00",
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "nanagei:7630d93e36c3",
+   "source": "nanagei",
+   "source_name": "第七藝術劇場 上映作品・イベント",
+   "genre": "映画",
+   "title": "--> 1/23(土)～ 人生フルーツ 10周年記念上映",
+   "url": "https://www.nanagei.com/mv/mv_n2237.html",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:06ebb0b463d5",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 笑福亭 笑生/桂 三語/木村 ライダー（漫談） 桂 かい枝/仲入り/林家 うさぎ/ 笑福亭 飛梅/露の 都 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17533/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:58b9b171dfb7",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 笑福亭 笑生/桂 三語/木村 ライダー（漫談） 桂 かい枝/仲入り/林家 うさぎ/ 笑福亭 飛梅/笑福亭 学光 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17534/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:be8a955432a8",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 笑福亭 呂翔/桂 鯛蔵/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 文福/ 桂 弥っこ/露の 都 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17543/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:e669c76a0324",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 笑福亭 呂翔/桂 鯛蔵/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 かい枝/ 桂 弥っこ/桂 文福 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17544/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b9987e0d9f38",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 源太/桂 紋四郎/木村 ライダー（漫談） 桂 春蝶/仲入り/林家 うさぎ/ 笑福亭 飛梅/桂 梅團治 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17528/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:b7b853ab44dc",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 鯛蔵/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 文福/ 桂 三語/露の 都 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17542/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:ac25435e8a71",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 鯛蔵/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 文福/ 桂 三語/露の 都 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17545/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:fd8a1fd4d95c",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 鯛蔵/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 かい枝/ 桂 三語/桂 文福 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17547/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:5b0c6e3876bf",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 紋四郎/木村 ライダー（漫談） 桂 吉弥/仲入り/林家 うさぎ/ 笑福亭 飛梅/笑福亭 学光 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17530/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:2d00705f6341",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 紋四郎/木村 ライダー（漫談） 桂 かい枝/仲入り/林家 うさぎ/ 笑福亭 飛梅/露の 都 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17524/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:ffe9da6f7cb7",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 紋四郎/木村 ライダー（漫談） 桂 かい枝/仲入り/林家 うさぎ/ 笑福亭 飛梅/桂 塩鯛 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17532/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:58988a684d1e",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 二豆/桂 三語/木村 ライダー（漫談） 桂 米紫/仲入り/桂 しん吉/ 笑福亭 飛梅/露の 都 12/12（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17531/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:5e42b3ad3744",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 桂 おとめ/桂 鯛蔵/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 文福/ 桂 三語/露の 都 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17546/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:409e7b23b955",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "開演前の一席 未定/ 月亭 希遊/桂 弥っこ/桂 勢朝（南京玉すだれ） 桂 春雨/仲入り/桂 かい枝/ 桂 鯛蔵/桂 文福 12/26 （土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17548/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:c9dd7ced4c94",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 笑福亭 智丸/露の 紫/笑福亭 仁福/ 桂 米二/仲入り/桂 阿か枝/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17536/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:cfa66bf0238d",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 笑福亭 智丸/桂 坊枝/笑福亭 仁福/ 桂 米二/仲入り/桂 しん吉/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17535/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:61e995e74d8a",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 笑福亭 智丸/桂 坊枝/笑福亭 仁福/ 桂 福團治/仲入り/桂 しん吉/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17537/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:cd6dba679257",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 桂 弥っこ/露の 紫/笑福亭 仁福/ 桂 米二/仲入り/桂 阿か枝/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17539/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:6e604989f2df",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 桂 弥っこ/笑福亭 智丸/笑福亭 仁福/ 桂 米二/仲入り/桂 しん吉/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17538/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:fe699e58533a",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 桂 弥っこ/桂 坊枝/笑福亭 仁福/ 桂 福團治/仲入り/桂 しん吉/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17540/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kirakukan:0a676d8b9965",
+   "source": "kirakukan",
+   "source_name": "神戸新開地・喜楽館 公演",
+   "genre": "お笑い",
+   "title": "昼席～桂二葉主任興行～ 開演前の一席 未定/ 桂 二豆/露の紫/笑福亭 仁福/ 桂 福團治/仲入り/桂 しん吉/ 伏見 紫水（曲独楽）/桂 二葉 12/19（土）よりチケット発売開始！！ 注意事項・その他： ※ 未就学児童の入場は遠慮ください。 ※ 車椅子の方は事前にお知らせください。 主催：公益社団法人上方落語協会",
+   "url": "https://kobe-kirakukan.jp/performances/17541/",
+   "published": null,
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:fea10744e09f",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "USJコナン2027チケット発売日発表！新一の謎解き・安室透のライブレストラン詳細",
+   "url": "https://happyell.co.jp/usj-conan2027-ticket",
+   "published": "2026-12-09T13:43:38+09:00",
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:c73170ad8067",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "7人の葛飾北斎が歌い踊る！ミュージカル「HUNGER」大阪公演の見どころと日程・特典",
+   "url": "https://happyell.co.jp/musical-hunger-osaka2026",
+   "published": "2026-12-09T07:10:24+09:00",
+   "first_seen": "2026-12-10T08:59:33+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
+   "baseline": false
+  },
   {
    "id": "walker-kansai-anime:18b68e28c858",
    "source": "walker-kansai-anime",
@@ -11,7 +335,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e622556/",
    "published": null,
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -23,7 +347,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hN2dCY194eVBKSkVORXdEWVZqNDAzU2l6QUxscnZIcUVmYWt2ZVNCV2ZLak9mXzRSN1duZ1R6ZmR2S1dfUjJpaWhZMHFtRFIyQ2hsZkhWbnE0QzY5cTZEQzUtcUUxWHI5Z1djaFIxV2FRX0JnTEltM2ZhYktGbG8?oc=5",
    "published": "2026-12-03T19:30:00+09:00",
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -35,7 +359,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeHRiT0VmZFd2NUQ1bmFNRmpzYThSS290eFZITk9UVlFKa3ZzWldRWDNyYzlSbUZZOFFvWU54a2plaGo3TG5uSW4zbVNkNllBdklOamp2WHNSOTBybTBmS0xmU1J0MXFtMEE0WjdaSE5BUTJPU2hvd29zaENNeWh0eUl3VjFFV19SMjJUaGxR?oc=5",
    "published": "2026-12-08T18:00:49+09:00",
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -47,7 +371,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU16T2V0SVRnTTM3MXhaei1BVG5ST0pPY3R1STlURFFEYWNDYUczVDdpa3pSUzJ5Wlk1Qk1FT3Y0YmVZU0hBUG1YQThyS2I4SUxJdmthRXNUMHIyakg5Tlk3X3lFejVQQlJ3dW5yQ1ZPd0d3WTlobnNDVFJRZmNYcWptRmRMQlBsQWUtRkFR?oc=5",
    "published": "2026-12-08T18:33:06+09:00",
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -59,7 +383,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17450/",
    "published": null,
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -71,7 +395,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17451/",
    "published": null,
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -83,7 +407,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17452/",
    "published": null,
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -95,7 +419,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17448/",
    "published": null,
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -107,7 +431,7 @@
    "url": "https://happyell.co.jp/kaiyukan-rakko",
    "published": "2026-12-08T07:57:58+09:00",
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -119,7 +443,7 @@
    "url": "https://happyell.co.jp/tennoji-zoo2026",
    "published": "2026-12-08T13:33:21+09:00",
    "first_seen": "2026-12-09T06:17:35+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -143,7 +467,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e614158/",
    "published": null,
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -155,7 +479,7 @@
    "url": "https://www.walkerplus.com/event/ar0725e622767/",
    "published": null,
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -167,7 +491,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e622558/",
    "published": null,
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -179,7 +503,7 @@
    "url": "https://oaff.jp/programs/subtitles2027/",
    "published": "2026-12-07T08:00:00+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -191,7 +515,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXR0VLSTNBYUNpN3FkVlNtRWp2X0VHb09nM3pnN09kRFAyMlFFeXJlX0dEY1VNN3NUZ1BidC1FaFBaaWM1Uk9hSzRyR2lNUQ?oc=5",
    "published": "2026-12-07T20:00:00+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -203,7 +527,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qX0tDcDdyVERiNnU2cTZ6clN4M2Y1U2k3REJrMlhUeHcwSFFGZGxVVVFCNnUtaGNoaUNQTVdNc0I0VExJbTBfemRjRFdJM2o2WVIweTh3?oc=5",
    "published": "2026-12-04T00:57:46+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -227,7 +551,7 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5nSVAwV3lOT1dFanFJYnc1eGdLenZJcHM4ZzloNUtQS3NQRnlibXN5cGhheWI0R3IzVmF5YTdWcF9ZVDQ?oc=5",
    "published": "2026-11-21T17:00:00+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -263,7 +587,7 @@
    "url": "https://happyell.co.jp/lego-lucua",
    "published": "2026-12-07T10:21:24+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -275,7 +599,7 @@
    "url": "https://happyell.co.jp/kurasushi-myaku-myaku2026",
    "published": "2026-12-07T10:46:52+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -287,7 +611,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65907/",
    "published": "2027-02-24T23:58:20+09:00",
    "first_seen": "2026-12-08T07:43:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -299,7 +623,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/127-3.html",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -311,7 +635,7 @@
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIaVBXRjdra1FYeDdHLWpERHJBNktZSk1SSXFsNlZpdGZCbGdsMGZCX3ZyNENjQkdaOFpnaGZfYjY0NW1OcXN3?oc=5",
    "published": "2026-12-05T20:27:43+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -323,7 +647,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdFJqZmhUT25oREo1ZV8ydzYyR2ROdW96cVE3STctWjRkV1hxN2trTjJJM1ZHeXZYQUkwUVFqc1dESzZ2X3k5U1VCYUxkUQ?oc=5",
    "published": "2026-12-06T12:00:00+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -335,7 +659,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdFJqZmhUT25oREo1ZV8ydzYyR2ROdW96cVE3STctWjRkV1hxN2trTjJJM1ZHeXZYQUkwUVFqc1dESzZ2X3k5U1VCYUxkUQ?oc=5",
    "published": "2026-12-06T12:00:00+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -359,7 +683,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dkVvd01HN0ppRTFFV2IxQ056UVBjOU9TT05feGozdENsR2M2MjdJTl9MM2NhNXVSX0c5c01IRS1UZ2FWcGtuMzRvdW81Q2FmbFNCMlc3MWJrUjBUMHRra2VHcG1RTXc?oc=5",
    "published": "2026-12-05T15:38:52+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -371,7 +695,7 @@
    "url": "https://kintetsuartkan.jp/info/1249/",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -383,7 +707,7 @@
    "url": "https://kintetsuartkan.jp/info/1242/",
    "published": null,
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -407,7 +731,7 @@
    "url": "https://www.hanjotei.jp/performances/day/65584/",
    "published": "2027-02-23T23:57:26+09:00",
    "first_seen": "2026-12-07T02:47:07+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -431,7 +755,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/1114-14.html",
    "published": null,
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -443,7 +767,7 @@
    "url": "https://kintetsuartkan.jp/info/1288/",
    "published": null,
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -455,7 +779,7 @@
    "url": "https://happyell.co.jp/kaneigyoko2026",
    "published": "2026-12-06T00:01:13+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -467,7 +791,7 @@
    "url": "https://happyell.co.jp/hirakata-park-sukiyaki2026",
    "published": "2026-12-03T22:34:36+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -479,7 +803,7 @@
    "url": "https://happyell.co.jp/gachagacha-expo-osaka2026",
    "published": "2026-12-05T09:30:51+09:00",
    "first_seen": "2026-12-06T02:53:32+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -515,7 +839,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17431/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -527,7 +851,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17429/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -539,7 +863,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17427/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -551,7 +875,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17430/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -563,7 +887,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17428/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -575,7 +899,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17432/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -587,7 +911,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17433/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -599,7 +923,7 @@
    "url": "https://kobe-kirakukan.jp/performances/17422/",
    "published": null,
    "first_seen": "2026-12-05T02:52:18+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -611,7 +935,7 @@
    "url": "https://www.walkerplus.com/event/ar0726e626184/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -623,7 +947,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQTBRWVFUTF9iLS1MMHZURDdDMU5xbEJET2xaWTlMNkF5TThfcllRbjhKcU9yRUJ2UEZYRnpXNEpxNVIzWTY4TFhpTlpEbXFReWk3N1c5MElOLXVzbDBQSDMyYTdud3lIYjloMEduZUxQU2NzaFE?oc=5",
    "published": "2026-11-12T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -635,7 +959,7 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEVBTkpoOWU2RXlUNjJRLTdsSzlBa0tKVmFqSWRqaXh3NUZoRWYyZ0d6VEVianhVa0dVQmRyTEJNeU5CV1ZQdnh2ZVQ3UlFoYnN6MFN0MllIY3h4UDJ5WlNSOUpoc3dzc2t4RGUzUUU1X2pjRU9Gc3BuU1dNR2U1VHJrc2NiY2ZIQkdOaVpB?oc=5",
    "published": "2026-11-28T10:30:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -647,7 +971,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UC1VR3BWZkFNVVZwVVJIQ0lXeWtMUUNnblBFei1aUlhZNnp3WXduYmVkTnMxNi15SmlsOC1SZnBNZGxaUU1ESGgtMVh3LUNEb0swamVMNVJYNUZBbkI2VW13?oc=5",
    "published": "2026-12-02T17:30:03+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -659,7 +983,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeURoRDNFOGRHc1FSOEpORmJRYlY4QTU5blBUd2JSSWswd3M0c0dwQjZLaUlBTGlVM1ZHTDRCR0lZWmFEQjQyOVgwcENjajB4a013YUM2NkJpUU9GSXpvc0Q5ZmVMUVlVVjgtU3RWZEJ2TzVIdjE5OTNYQVQyY3lsTjllLTA2cHVzb1VKQzk0dU5IeWPSAY8BQVVfeXFMTl9XWTVrbEE5cy1tMVlHVHR5NEJMaERBUkVFeHRTWHdERWVDYkpLNWxydXVBSnZyX3VhQzZTZFRLUDdXeXNLVVczUmNPemJDajl0OXQzVkVCSnBNNU9VNnVEUnN1UU44ZnZ2NFlid2tzRGJUYTh6Y3ppd0ttcXVZRlhUcXphRjRwZU56NVJfNWc?oc=5",
    "published": "2026-11-21T17:00:00+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -683,7 +1007,7 @@
    "url": "https://kintetsuartkan.jp/info/1282/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -707,7 +1031,7 @@
    "url": "https://happyell.co.jp/haruhi-sos-expo-osaka2026",
    "published": "2026-12-03T19:39:49+09:00",
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -719,7 +1043,7 @@
    "url": "https://eiga.com/movie/107513/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -731,7 +1055,7 @@
    "url": "https://eiga.com/movie/107512/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -743,7 +1067,7 @@
    "url": "https://eiga.com/movie/107486/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -755,7 +1079,7 @@
    "url": "https://eiga.com/movie/107511/",
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
+   "last_seen": "2026-12-10T08:59:33+09:00",
    "baseline": false
   },
   {
@@ -780,342 +1104,6 @@
    "published": null,
    "first_seen": "2026-12-03T20:17:55+09:00",
    "last_seen": "2026-12-03T20:17:55+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:3099e009661a",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "第81回 肉肉パーク 草津市 矢橋帰帆島公園 大はらっぱ広場",
-   "url": "https://www.walkerplus.com/event/ar0725e624717/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-movie:3099e009661a",
-   "source": "walker-kansai-movie",
-   "source_name": "ウォーカープラス 関西 映画イベント",
-   "genre": "映画",
-   "title": "第81回 肉肉パーク 草津市 矢橋帰帆島公園 大はらっぱ広場",
-   "url": "https://www.walkerplus.com/event/ar0725e624717/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-anime:3099e009661a",
-   "source": "walker-kansai-anime",
-   "source_name": "ウォーカープラス 関西 アニメ・ゲーム",
-   "genre": "アニメ・マンガ",
-   "title": "第81回 肉肉パーク 草津市 矢橋帰帆島公園 大はらっぱ広場",
-   "url": "https://www.walkerplus.com/event/ar0725e624717/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-horror-exhibit-kansai:f982163ee5ad",
-   "source": "news-horror-exhibit-kansai",
-   "source_name": "ニュース: 関西のホラー展示",
-   "genre": "アート・展示",
-   "title": "日本リグランド、京都・北山でクリスマスイベント開催 クリスマスマーケットと本格ホラーを融合 | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtM2d5X1VCVXZWWlRFcFNmcktPRnVXbWhpclJHaGhmS1Nfb2ljUC1VSE1abDZEV2NuMXFUVWY1VVZXRHd3TGlGT0E2bFN4anV3?oc=5",
-   "published": "2026-12-01T17:57:00+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "manzaigekijyo:bd7b38c51243",
-   "source": "manzaigekijyo",
-   "source_name": "よしもと漫才劇場 お知らせ",
-   "genre": "お笑い",
-   "title": "2026年12月01日 トピックス マンゲキ12周年&森ノ宮マンゲキ6周年記念企画開催...",
-   "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/126-1.html",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "manzaigekijyo:ef3d7d2a8882",
-   "source": "manzaigekijyo",
-   "source_name": "よしもと漫才劇場 お知らせ",
-   "genre": "お笑い",
-   "title": "2026年12月01日 お知らせ 東西よしもと漫才劇場4館合同大晦日フェス 開催決定...",
-   "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/2025-8.html",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "manzaigekijyo:2f9da7138c7d",
-   "source": "manzaigekijyo",
-   "source_name": "よしもと漫才劇場 お知らせ",
-   "genre": "お笑い",
-   "title": "2026年12月01日 12・1月公演スケジュール",
-   "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/post.html",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:41a8d75ba6af",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "笑福亭たまのお喜楽独演会 笑福亭 たま「らくだ」「陰陽師」 桂 紅雀 桂 惣兵衛 桂 九寿玉 ※11/12（木）12時よりチケット発売開始！！ 開演：18 時45分（開場18時15分） 料金：前売 3,000円 当日 3,500円 40歳以下 前売 1,000円 当日 1,500円 座種：指定席 お問い合わせ先：（株）笑福亭たま事務所 （080-8515-1810）yoyakutamajimusho@gmail.com 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。 神戸新開地・喜楽館にお越し下さるお客様へのお知らせとお願い（https:/",
-   "url": "https://kobe-kirakukan.jp/performances/17267/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:9a8ffa4e2a51",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "桂惣兵衛京阪神12ヶ月連続独演会 桂 健枝郎 桂 惣兵衛 桂 惣兵衛 「あわての使者」 桂 福丸 「しじみ売り」 中入 桂 惣兵衛 「茶の湯」 ※12月７日（月）12：00よりチケット発売開始！！ 開演：18時（開場17時30分） 料金：前売 2,500円 当日 3,000円 席種：自由席 主催・お問い合わせ先：(株)米朝事務所（06‐6365‐8281）（平日10時～18時） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。 神戸新開地・喜楽館にお越し下さるお客様へのお知らせとお願い（https://kobe-kirakukan.jp/ne",
-   "url": "https://kobe-kirakukan.jp/performances/17266/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:811ea05dbcc2",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "桂八十助 まっすぐ古典 ２月席 桂 八十助 ３席 ※10/1（木）12:00よりチケット発売開始！ 開演：10時30分（開場10時00分） 料金：前1,800円 当日 2,000円 席種：自由席 お問い合わせ先：神戸新開地・喜楽館（078‐335‐7088） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。 神戸新開地・喜楽館にお越し下さるお客様へのお知らせとお願い（https://kobe-kirakukan.jp/news/857/）",
-   "url": "https://kobe-kirakukan.jp/performances/16957/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:a5eda5413b91",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "林家染八 芸歴15周年記念 染八まつり 林家 染八 「落語」 旭堂 一海 「講談」 林家 染八 「落語」 仲入り ヤ―レンズ 「漫才」 林家 染八 「落語」 開演：19時（開場18時） 料金：前売 3,000円 当日 3,500円 席種：指定席 主催・お問い合わせ先染八まつり事務局(raku.go.burdock@gmail.com) 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください 神戸新開地・喜楽館にお越し下さるお客様へのお知らせとお願い（https://kobe-kirakukan.jp/news/857/）",
-   "url": "https://kobe-kirakukan.jp/performances/17358/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:6ee93ec3ad7a",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "月亭柳正 入門5周年記念落語会 月亭 柳正 桂 歌々志 11/26（木）よりチケット発売！！ （喜楽館 11時、チケットぴあ・セブンイレブン 12時） 開演：19時00分（開場18時30分） 料金：前売 2,500円 当日 3,000円 座種：自由席（整理番号なし） 主催・お問い合わせ先：神戸新開地・喜楽館（078-335-7088） 注意事項・その他： ※ 未就学児童の入場はご遠慮ください。 ※ 車椅子の方は事前にお知らせください。 ※ 公演中の録音・録画はご遠慮ください。 ※ 出演者は都合により変更になる場合がございます。 ※ 駐車場はございません。近隣のコインパーキングをご利用ください。",
-   "url": "https://kobe-kirakukan.jp/performances/17329/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "kirakukan:f2ee02a7ba2b",
-   "source": "kirakukan",
-   "source_name": "神戸新開地・喜楽館 公演",
-   "genre": "お笑い",
-   "title": "文之助・九雀・吉弥の神戸らくごビレッジ その147 桂 長佐久 「開口一番」 桂 吉弥 「AⅠシテル」（石山悦子・作） 桂 九雀 「淡路吹き戻し」 中入り 桂 文之助 「景清」 ※12/13（日）10:00～よりチケット発売開始！！ 開演：18時30分（開場18時） 料金：前売 3,000円 当日 3,500円 席種：指定席 お問い合わせ先：さかいひろこworks（06-6155-5561／平日10時～17時30分 ※留守電対応の場合あり） （info@sakaihirokoworks.net） ※障がい者・介助者ペア割引券（3,500円）の設定もございます。 ご購入・詳細はさかいひろこwor",
-   "url": "https://kobe-kirakukan.jp/performances/17413/",
-   "published": null,
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:851a90829d2f",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "大阪「ゴジラ博 マイナスの世界」の見どころ！開催記念商品を紹介します",
-   "url": "https://happyell.co.jp/godzilla-haku-minus-osaka",
-   "published": "2026-12-01T18:28:09+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:98302154d294",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "名探偵コナンプラザ 大阪 ルクア サウス店会場！限定グッズ＆フォトスポットを紹介",
-   "url": "https://happyell.co.jp/conanplaza-osaka",
-   "published": "2026-12-01T17:52:16+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:3217b54d807e",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "万博ガンダムが大阪（ルクア サウス）へ！実物大ヘッド（頭部）お披露目セレモニーを取材",
-   "url": "https://happyell.co.jp/gundam-head-osaka2026",
-   "published": "2026-12-01T10:30:53+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-07T02:47:07+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:62b3999e0d20",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "スクエニ公式ショップ「SQUARE ENIX NEXUS」が大阪・梅田に12月23日オープン！ドラクエ・FFの大阪限定グッズも登場",
-   "url": "https://happyell.co.jp/square-enix-nexus-osaka",
-   "published": "2026-12-01T19:51:39+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-08T07:43:32+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:bbbe5bc95507",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "【大阪・梅田】NHKキャラクターショップがLUCUA SOUTHにオープン！先行販売グッズや「忍たま乱太郎」「ワンワン」のスタチュー展示も！",
-   "url": "https://happyell.co.jp/nhk-character-shop-osaka",
-   "published": "2026-12-02T07:00:30+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:968977e8cc22",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "第15回 夜は繁昌亭で凡梅展",
-   "url": "https://www.hanjotei.jp/performances/night/65748/",
-   "published": "2027-02-28T23:58:43+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:1caec33cda05",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "福丸錬成会 vol.7",
-   "url": "https://www.hanjotei.jp/performances/night/65721/",
-   "published": "2027-03-11T23:58:20+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-06T02:53:32+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:5a9e6cf986fa",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "月曜朝席in繁昌亭 吉弥む～ぶ やよい",
-   "url": "https://www.hanjotei.jp/performances/morning/65212/",
-   "published": "2027-03-29T23:56:41+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-06T02:53:32+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:05b7ed96d447",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "昼席：番組案内",
-   "url": "https://www.hanjotei.jp/performances/day/65617/",
-   "published": "2027-02-26T23:57:07+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:5e17e8fdc300",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "昼席：番組案内",
-   "url": "https://www.hanjotei.jp/performances/day/65588/",
-   "published": "2027-02-24T23:57:27+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:88a86e659a26",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "昼席：番組案内",
-   "url": "https://www.hanjotei.jp/performances/day/65605/",
-   "published": "2027-02-28T23:57:19+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:d720afd3e744",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "昼席：番組案内",
-   "url": "https://www.hanjotei.jp/performances/day/65596/",
-   "published": "2027-02-25T23:57:08+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:fc30651a004b",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "昼席：番組案内",
-   "url": "https://www.hanjotei.jp/performances/day/65602/",
-   "published": "2027-02-27T23:57:29+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:48a725ecbc77",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "ぼっちゃんとおっちゃんの会～桂吉坊・ナオユキ二人会～",
-   "url": "https://www.hanjotei.jp/performances/night/65836/",
-   "published": "2027-02-23T23:58:35+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
-   "baseline": false
-  },
-  {
-   "id": "hanjotei:1df1725f081b",
-   "source": "hanjotei",
-   "source_name": "天満天神繁昌亭 公演",
-   "genre": "お笑い",
-   "title": "◆天神寄席2月席「未来の大看板だよーん」",
-   "url": "https://www.hanjotei.jp/performances/night/65770/",
-   "published": "2027-02-25T23:58:22+09:00",
-   "first_seen": "2026-12-02T15:47:04+09:00",
-   "last_seen": "2026-12-09T06:17:35+09:00",
    "baseline": false
   }
  ]
