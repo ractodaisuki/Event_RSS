@@ -4,7 +4,35 @@
     <title>関西イベント新着（Event_RSS）</title>
     <link>https://github.com/ractodaisuki/Event_RSS</link>
     <description>関西のアニメ・お笑い・映画などの情報源から、新しく見つかった項目</description>
-    <lastBuildDate>Sat, 12 Dec 2026 11:21:36 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:04:48 +0900</lastBuildDate>
+    <item>
+      <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] 子どもたちの落語を聞いて今年も笑い納め！</title>
+      <link>https://www.walkerplus.com/event/ar0728e626880/</link>
+      <guid isPermaLink="false">walker-kansai-owarai:4fc4a2c582a3</guid>
+      <category>お笑い</category>
+      <pubDate>Sun, 13 Dec 2026 10:04:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ウォーカープラス 関西 映画イベント] とよキネマVol.88 「LOST LAND／ロストランド」</title>
+      <link>https://www.walkerplus.com/event/ar0727e623823/</link>
+      <guid isPermaLink="false">walker-kansai-movie:e8ddf3144208</guid>
+      <category>映画</category>
+      <pubDate>Sun, 13 Dec 2026 10:04:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: 青春38きっぷ（十九人・4000・無尽蔵）] 斉藤和義「青春38きっぷ」ツアー2005 セットリストまとめ - もとりょこblog -</title>
+      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTYmRfMlNVby0yUFdsdUVrd1htcFI5RUVRaGlkMHJsNXo4aEhCeVg1ZEwtUW1xVzJucjJtZDZjTHVPZ0xEQjVXVkpR?oc=5</link>
+      <guid isPermaLink="false">news-seishun38:f80ab0399c5d</guid>
+      <category>お笑い</category>
+      <pubDate>Sun, 13 Dec 2026 10:04:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>[映画.com 公開予定] 映画ちいかわ 人魚の島のひみつ</title>
+      <link>https://eiga.com/movie/105109/</link>
+      <guid isPermaLink="false">eiga-coming:44ad3b6856cd</guid>
+      <category>映画</category>
+      <pubDate>Sun, 13 Dec 2026 10:04:48 +0900</pubDate>
+    </item>
     <item>
       <title>[なんばグランド花月 お知らせ] 2026年12月09日 お詫び 12/22（火） 冬休み特別興行②③・19時ライブ 吉本新喜劇 森田まりこ・松浦...</title>
       <link>https://ngk.yoshimoto.co.jp/2026/12/1222-234.html</link>
@@ -578,48 +606,6 @@
       <guid isPermaLink="false">hanjotei:3543ddadfd61</guid>
       <category>お笑い</category>
       <pubDate>Mon, 07 Dec 2026 02:47:07 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] 開戦の日平和祈念事業「落語と平和～ピースおおさか平和寄席～」</title>
-      <link>https://www.walkerplus.com/event/ar0727e622013/</link>
-      <guid isPermaLink="false">walker-kansai-owarai:476eb51eb4de</guid>
-      <category>お笑い</category>
-      <pubDate>Sun, 06 Dec 2026 02:53:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[なんばグランド花月 お知らせ] 2026年12月05日 お詫び 12/6（日）フットボールアワー 休演のお知らせ</title>
-      <link>https://ngk.yoshimoto.co.jp/2026/12/1114-14.html</link>
-      <guid isPermaLink="false">ngk:370e85443558</guid>
-      <category>お笑い</category>
-      <pubDate>Sun, 06 Dec 2026 02:53:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[近鉄アート館] どしろうと寄席 阿倍野版 通算263番</title>
-      <link>https://kintetsuartkan.jp/info/1288/</link>
-      <guid isPermaLink="false">kintetsu-artkan:0d35c3048971</guid>
-      <category>お笑い</category>
-      <pubDate>Sun, 06 Dec 2026 02:53:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ハピエル（関西のアニメ展・マンガ展）] 本日開催【寛永行幸四百年祭2026】京都に400年前の大行列がよみがえる！出発式から二条城まで現地レポート</title>
-      <link>https://happyell.co.jp/kaneigyoko2026</link>
-      <guid isPermaLink="false">happyell:e737c0cb7de4</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sun, 06 Dec 2026 02:53:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ハピエル（関西のアニメ展・マンガ展）] ひらパー×岡田准一の映画コラボ2026！新ポスター「SUKIARI」と限定ステッカーのもらい方</title>
-      <link>https://happyell.co.jp/hirakata-park-sukiyaki2026</link>
-      <guid isPermaLink="false">happyell:402c861a4495</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sun, 06 Dec 2026 02:53:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ハピエル（関西のアニメ展・マンガ展）] 【大阪・ガチャガチャ展2026】実は日本発祥じゃなかった！？懐かしの名作から最新ガチャまで、大人も夢中になる展覧会を体験</title>
-      <link>https://happyell.co.jp/gachagacha-expo-osaka2026</link>
-      <guid isPermaLink="false">happyell:ba8f6b56bbe7</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sun, 06 Dec 2026 02:53:32 +0900</pubDate>
     </item>
   </channel>
 </rss>
