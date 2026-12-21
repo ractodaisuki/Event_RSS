@@ -4,7 +4,56 @@
     <title>関西イベント新着（Event_RSS）</title>
     <link>https://github.com/ractodaisuki/Event_RSS</link>
     <description>関西のアニメ・お笑い・映画などの情報源から、新しく見つかった項目</description>
-    <lastBuildDate>Mon, 21 Dec 2026 00:11:31 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:50:13 +0900</lastBuildDate>
+    <item>
+      <title>[ウォーカープラス 関西 映画イベント] 市民大学講座 映画監督 安田淳一『 映画愛を語る』</title>
+      <link>https://www.walkerplus.com/event/ar0728e628449/</link>
+      <guid isPermaLink="false">walker-kansai-movie:20c19c73773f</guid>
+      <category>映画</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: 梨（ホラー作家）の展示・イベント] 【恐怖心展福岡会場】ホラー作家・梨氏のトークイベント開催決定！ - www.tv-tokyo.co.jp</title>
+      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTFBjelJoRmMyT1RlR2VESTdKcW9MbVZqcl9mTmhWd2EwRGt2RC1EUHVBVDNvMmZRckZidXFRbFdOZTZuS1JLd3BkOTBIQWx1cWl5dEJLcVcySmRIZHhMN0J5bWpTQnNjclE1MFlvNF9B?oc=5</link>
+      <guid isPermaLink="false">news-nashi-horror:ba5592c18e1f</guid>
+      <category>アート・展示</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: 関西のエヴァンゲリオン展示・イベント] 【今週末イベント】屋内で楽しめる関西の12月5日・6日のおすすめイベント10選 - ウォーカープラス</title>
+      <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfUFFFcGhlWFUwRFRGdlYtMm1idFhteWhlZ3dUcTJjU0NzWFl3b1lPOUdyS0xhNWczNHRBenhfSGRDUTFpVGt5allza1pKTXg0eXRXYU5R0gFbQVVfeXFMTjZWZzBhX3gtekhEVzR2N2R0NlYzVk9tZTVWaXZrQmZweGt0UE5BY01SOWFyamlsYkRMTXhHclMzOXFMRFk2QmxmMTJxOHVMX1EyWVM1V3doa2VEMA?oc=5</link>
+      <guid isPermaLink="false">news-evangelion-kansai:bf5ed8935099</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: ダウ90000 の公演] 曽我部恵一が“異常なくらい難産”だった新曲配信、ダウ90000蓮見演出コントライブのテーマ曲 - ニコニコニュース</title>
+      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1SEFHODNUVFpXdTJvdVM1Nnk4SE0zb29xYnlSWFlkNWJId2s5RXhuZ2pReXVvTDJnUEcxcFBTVnlXaExGNmVOSHRJQWpRMkZTLXZVQw?oc=5</link>
+      <guid isPermaLink="false">news-daw90000-live:db0a6fe1c355</guid>
+      <category>お笑い</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[京都国際マンガミュージアム] 資料整理作業に伴う一部資料の出納・閲覧の停止について（2027/1/7～3/31）</title>
+      <link>https://kyotomm.jp/news/material_access_suspension/</link>
+      <guid isPermaLink="false">kyotomm:2f526fbb1cbd</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[京都国際マンガミュージアム] 《紙芝居》1月 実演者スケジュール</title>
+      <link>https://kyotomm.jp/news/kamishibai_january2027/</link>
+      <guid isPermaLink="false">kyotomm:6a9b78aa0101</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[赤ブーブー通信社 イベント一覧（COMIC CITY 大阪など）] 赤ブーブー通信社 イベント一覧（COMIC CITY 大阪など） のページが更新されました</title>
+      <link>https://www.akaboo.jp/event/</link>
+      <guid isPermaLink="false">akaboo-event:d87a5265ba86</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Tue, 22 Dec 2026 03:50:13 +0900</pubDate>
+    </item>
     <item>
       <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] 特撰落語会 春風亭昇太 林家たい平 二人会</title>
       <link>https://www.walkerplus.com/event/ar0725e627025/</link>
@@ -256,76 +305,6 @@
       <guid isPermaLink="false">kintetsu-artkan:712fb991c4bd</guid>
       <category>お笑い</category>
       <pubDate>Tue, 15 Dec 2026 15:29:33 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ウォーカープラス 関西 映画イベント] Kukaku映画会 レンタル家族</title>
-      <link>https://www.walkerplus.com/event/ar0727e627389/</link>
-      <guid isPermaLink="false">walker-kansai-movie:ea5a1838b12d</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[同人イベントNAVI 大阪府] SUPER DC RETURNS 2027冬</title>
-      <link>https://www.akaboo.jp/event/item/20207259.html</link>
-      <guid isPermaLink="false">shimeken-osaka:c3732ec98353</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ニュース: 関西のエヴァンゲリオン展示・イベント] エヴァンゲリオンイベント 高島屋京都店2026年8月6日～8月24日 - モノ評価ブログ - Howl.Link</title>
-      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwWnQ2aDc4cmdlOEJ3VHo2RlpSdlYzYVhkZHVfWUlzNm1vR3EzaFlFNWNhYTg0QklBNHVZ?oc=5</link>
-      <guid isPermaLink="false">news-evangelion-kansai:e6caf7ab20c4</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ニュース: 関西のエヴァンゲリオン展示・イベント] エヴァ30周年記念展「ALL OF EVANGELION」大阪会場に前田真宏の巨大壁面画が登場！松原秀典の在廊ドローイングがグッズ3種に - Excite エキサイト</title>
-      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE54RFFXT1dOWXhybzRHQUtfbzhzdlRRM3djNDZuMzYzWkJIN0RVVUM3eV90Tlo0NFpEbGJITG9WWjhhdlI4UFAzajNUeEpGTU1ZV0xhYncxUkR4N05YY3BMRDFpanA1Wl9fMHB6ZUxCNA?oc=5</link>
-      <guid isPermaLink="false">news-evangelion-kansai:653fdfa468d8</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[第七藝術劇場 上映作品・イベント] --&gt; 3/6(土) マゼラン</title>
-      <link>https://www.nanagei.com/mv/mv_n2241.html</link>
-      <guid isPermaLink="false">nanagei:e365c7d38278</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[第七藝術劇場 上映作品・イベント] --&gt; 2/6(土) 館長、最後の日</title>
-      <link>https://www.nanagei.com/mv/mv_n2238.html</link>
-      <guid isPermaLink="false">nanagei:ed166439b77f</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[第七藝術劇場 上映作品・イベント] --&gt; 2/20(土) 欲望</title>
-      <link>https://www.nanagei.com/mv/mv_n2236.html</link>
-      <guid isPermaLink="false">nanagei:4d02327d4793</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[第七藝術劇場 上映作品・イベント] --&gt; 1/9(土)のみ ＜シアターセブン 1/10(日)～＞ 彼女にあったら、よろしくと</title>
-      <link>https://www.nanagei.com/mv/mv_n2242.html</link>
-      <guid isPermaLink="false">nanagei:f83964779a35</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[第七藝術劇場 上映作品・イベント] --&gt; 1/30(土)～ イングマール・ベルイマン没後20年記念 特集上映「スリー・マスターピース・オブ・ベルイマン」</title>
-      <link>https://www.nanagei.com/mv/mv_n2239.html</link>
-      <guid isPermaLink="false">nanagei:10af8adf6559</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
-    </item>
-    <item>
-      <title>[第七藝術劇場 上映作品・イベント] --&gt; 1/23(土) デフリンピック・ストーリーズ</title>
-      <link>https://www.nanagei.com/mv/mv_n2240.html</link>
-      <guid isPermaLink="false">nanagei:12ff9f979f9b</guid>
-      <category>映画</category>
-      <pubDate>Mon, 14 Dec 2026 09:44:32 +0900</pubDate>
     </item>
   </channel>
 </rss>
