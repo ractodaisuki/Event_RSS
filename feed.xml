@@ -4,7 +4,63 @@
     <title>関西イベント新着（Event_RSS）</title>
     <link>https://github.com/ractodaisuki/Event_RSS</link>
     <description>関西のアニメ・お笑い・映画などの情報源から、新しく見つかった項目</description>
-    <lastBuildDate>Fri, 25 Dec 2026 01:20:42 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:27:06 +0900</lastBuildDate>
+    <item>
+      <title>[ニュース: 十九人 の公演] 「M-1グランプリ2026スペシャルツアー」開催決定！王者・豪快キャプテンら続々 - ナタリー</title>
+      <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE90RzVKNlRqa2h6SW04WFRzblhuaGNiSXVPOTVyZUVJV3ZSS1FLSjhFMWdJRG5LTll3RVdRMGdxdmpCUkdCdkIzTTFabDhUQQ?oc=5</link>
+      <guid isPermaLink="false">news-jukyunin-live:1cc726798fca</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: ダウ90000 の公演] 9番街レトロなかむら、ラランド・サーヤ、ダウ90000蓮見のライブ再び（お笑いナタリー） - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBueTR2ZFpKZUJjVjdKRmlqekhUcEZtQS1mVG51WEg3b1NTOTdHRnhPMWVwdnlvZUpCY3BxUDZ3RVV1bEtoVXEzQjgwYjByOE1KMjEyWWhFM184T1NFZ3BRS0cyUS1ZYUNtelh4QW9UcGpKNlpJbTdyUG9kYVlzcnM?oc=5</link>
+      <guid isPermaLink="false">news-daw90000-live:b78da623c7c4</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[よしもと漫才劇場 お知らせ] 2026年12月25日 2027年2月スケジュールアップしました！</title>
+      <link>https://manzaigekijyo.yoshimoto.co.jp/2026/12/8-12.html</link>
+      <guid isPermaLink="false">manzaigekijyo:9f0d14d04b7c</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[京都国際マンガミュージアム] 年末年始休館のお知らせ（12/26 ～1/6）</title>
+      <link>https://kyotomm.jp/news/closurenotice26-27/</link>
+      <guid isPermaLink="false">kyotomm:16375b0b6163</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[京都国際マンガミュージアム] 【2027年3月31日〆切】オンライン学術雑誌『マンガ・スタディーズ』で論文募集開始！</title>
+      <link>https://kyotomm.jp/news/manga_studies_call_for_papers/</link>
+      <guid isPermaLink="false">kyotomm:4272d5061591</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[京まふ 公式] 京まふ 公式 のページが更新されました</title>
+      <link>https://kyomaf.kyoto/</link>
+      <guid isPermaLink="false">kyomaf:ca4ff092f9b5</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[近鉄アート館] ［ハルカス寄席 2月・3月］</title>
+      <link>https://kintetsuartkan.jp/info/1315/</link>
+      <guid isPermaLink="false">kintetsu-artkan:6d04bf5c213a</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ハピエル（関西のアニメ展・マンガ展）] JCB マジカル クリスマス 2027開催！ディズニー貸切の応募方法・3コース比較と2026年レポート</title>
+      <link>https://happyell.co.jp/jcb-magical-christmas2027</link>
+      <guid isPermaLink="false">happyell:2d7b900cf1a4</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
+    </item>
     <item>
       <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] 江戸から続く伝統奇術と和楽器の生演奏</title>
       <link>https://www.walkerplus.com/event/ar0727e622682/</link>
@@ -312,34 +368,6 @@
       <guid isPermaLink="false">happyell:4baa4d6de278</guid>
       <category>アニメ・マンガ</category>
       <pubDate>Sat, 19 Dec 2026 23:56:17 +0900</pubDate>
-    </item>
-    <item>
-      <title>[なんばグランド花月 お知らせ] 2026年12月18日 公演 真冬の怪談花月～本当にあった！？怖い話～ 開催決定‼</title>
-      <link>https://ngk.yoshimoto.co.jp/2026/12/10week.html</link>
-      <guid isPermaLink="false">ngk:4d7babe053a9</guid>
-      <category>お笑い</category>
-      <pubDate>Sat, 19 Dec 2026 00:41:37 +0900</pubDate>
-    </item>
-    <item>
-      <title>[京都国際マンガミュージアム] 《マンガ工房》1月 実演カレンダー</title>
-      <link>https://kyotomm.jp/news/mangastudio_january2027/</link>
-      <guid isPermaLink="false">kyotomm:f9b93500e75e</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 19 Dec 2026 00:41:37 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ハピエル（関西のアニメ展・マンガ展）] エディオンなんば本店に人型ロボット登場！未来のAI家電を体験できる新スポット</title>
-      <link>https://happyell.co.jp/edion-namba-humanoid-robot</link>
-      <guid isPermaLink="false">happyell:a4511089a8f1</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 19 Dec 2026 00:41:37 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ハピエル（関西のアニメ展・マンガ展）] 【淡路島・ニジゲンノモリ】ゴジラファン必見！『ゴジラ-0.0特別展』がスタート！ゴジラの世界を全身で体験！</title>
-      <link>https://happyell.co.jp/nijigennomori-godzilla</link>
-      <guid isPermaLink="false">happyell:44aea2fdcb21</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 19 Dec 2026 00:41:37 +0900</pubDate>
     </item>
   </channel>
 </rss>
