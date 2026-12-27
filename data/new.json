@@ -1,7 +1,163 @@
 {
- "generated_at": "2026-12-27T00:37:56+09:00",
+ "generated_at": "2026-12-28T00:59:58+09:00",
  "days": 7,
  "items": [
+  {
+   "id": "walker-kansai-owarai:47ef71017fa7",
+   "source": "walker-kansai-owarai",
+   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
+   "genre": "お笑い",
+   "title": "彦根亭みずほ寄席「新春落語まつり」Vol.65",
+   "url": "https://www.walkerplus.com/event/ar0725e628762/",
+   "published": null,
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "walker-kansai-movie:4228f3a58e37",
+   "source": "walker-kansai-movie",
+   "source_name": "ウォーカープラス 関西 映画イベント",
+   "genre": "映画",
+   "title": "映文連アワード2026 受賞作品上映会 in 大阪",
+   "url": "https://www.walkerplus.com/event/ar0727e629270/",
+   "published": null,
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-evangelion-kansai:8dcd67b9a368",
+   "source": "news-evangelion-kansai",
+   "source_name": "ニュース: 関西のエヴァンゲリオン展示・イベント",
+   "genre": "アニメ・マンガ",
+   "title": "【大阪】『エヴァンゲリオン』前田真宏氏が描いた巨大壁面画、ひらパーで初公開へ 「30周年記念展」追加情報 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qVlE4Z0N1Q1JSWk5CZGFwdHdMQjBadXR3RXhfcllKM1VIVjBKblhjbVY4V0EtN3VIUThRUDl0TzlLR2pZXzFwU3N6aXcxSGRzbXVyZ0hFVnNIRUc1MkJmc2tpQTJGeV9JaVI0aXQ5WQ?oc=5",
+   "published": "2026-12-27T01:43:01+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:aff54cf3a88a",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000演劇公演「ずっと正月」再演、3・4月に3都市ツアー決定（ステージナタリー） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2swREN2cTBjZ3IzZFVPNzNac0NPbXFtUTdPV29LZ2lHc0E4amdUU1hiSmdHSTNRTURHSlFKTmZlcDhBN050cm50eXJ0SERYUmt3R3Z1MHdXT1JvUENLVVRxdUkwMGh6QlBNZThUblctdC0ydVlmdWZRNXVVdTEtSlZ2THNDUUZxMV9QOU1n?oc=5",
+   "published": "2026-12-27T20:30:11+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:5f39767079ce",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000演劇公演「ずっと正月」再演、3・4月に3都市ツアー決定 - ナタリー",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aa1NFdXdkazVjekxON2RQZHllaDRjUmJEWWEtSmxkdWxYR2VsTmcyTG1ncmJ1YnlmUFByamNraVlTNXA1ZjZRUEQxWUY?oc=5",
+   "published": "2026-12-27T20:30:00+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:986c47c26466",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000演劇公演「ずっと正月」再演、3・4月に3都市ツアー決定 (ステージナタリー) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjlIWF9GcnI0ajc1Vmc2ZlE0R2c2OXFFTVRDOHBVYURoR1p0NW5RZkpXNmlTcGZ0ZjNWRFN6Xy03YjBEbXNfTjMwUkVOX0xjQzFIM3dHNEFsZm5BZXNJQWhPN21COUxUeWFBVDZCVGpqTUs5ZEFFY3dRUktoLWJzX3k1alFrNE95bEFFS2dB?oc=5",
+   "published": "2026-12-27T20:39:22+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "news-daw90000-live:83d402943145",
+   "source": "news-daw90000-live",
+   "source_name": "ニュース: ダウ90000 の公演",
+   "genre": "お笑い",
+   "title": "ダウ90000 第8回演劇公演「ずっと正月」再演 - ナタリー",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBETHFiVVhOX1loemtDUHZ5Ny1HdlRKUXRDUV9VRUhOU1U4dk0xUzFQb3JHT1o4am9ZRDZHakRKcG9icFVHMHZQaWlR?oc=5",
+   "published": "2026-12-27T20:32:45+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "kcomitia:d590f54b3792",
+   "source": "kcomitia",
+   "source_name": "関西コミティア",
+   "genre": "アニメ・マンガ",
+   "title": "2026年12月27日 NEW! ティアズマガジンかんさい78 事前販売のお知らせ",
+   "url": "https://www.k-comitia.com/blog/2026/12/2116/",
+   "published": null,
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:9c01fafd511d",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "USJジェットコースター怖さランキング2027！絶叫系10種類・浮遊感を比較",
+   "url": "https://happyell.co.jp/usj-jetcoaster",
+   "published": "2026-12-27T17:39:49+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:799b73e62aa8",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "USJ2027年6月混雑予想｜梅雨の空いている日と雨の日攻略",
+   "url": "https://happyell.co.jp/usjcongestion6",
+   "published": "2026-12-27T22:45:51+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:48a59d2f44a8",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "USJ2027年5月混雑予想",
+   "url": "https://happyell.co.jp/usjcongestion5",
+   "published": "2026-12-27T21:23:11+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "happyell:c8bc0c161bb0",
+   "source": "happyell",
+   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
+   "genre": "アニメ・マンガ",
+   "title": "2027年11月にUSJへ行くなら？混雑・年間パス除外日・気温",
+   "url": "https://happyell.co.jp/usjcongestion11",
+   "published": "2026-12-27T22:33:30+09:00",
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
+  {
+   "id": "demachiza-event:ef19ff983e08",
+   "source": "demachiza-event",
+   "source_name": "出町座 イベント（舞台挨拶・トーク）",
+   "genre": "映画",
+   "title": "2026. 12 . 30 ( 水 ) 【舞台挨拶】『FORMA』坂本あゆみ監督 【舞台挨拶】 2026/12/30 水 ▶︎ 18:10-上映回 登壇：坂本あゆみ監督 *本編上映後に舞台挨拶を行います。 *ただいま電話予約を受付。券売と座席指定は当日先着順。 ▶予…",
+   "url": "https://demachiza.com/event/20885",
+   "published": null,
+   "first_seen": "2026-12-28T00:59:58+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
+   "baseline": false
+  },
   {
    "id": "news-horror-exhibit-kansai:41d27f3f902f",
    "source": "news-horror-exhibit-kansai",
@@ -11,7 +167,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96ZzVRdkRxOTlFUFNOUHBtNU5lWTAwWlBOWHFORm9sRGd0ZzdXUGVRbDR3VzkyNEhHMGlWS2wySGhCRUZUZVVWRTBOTGVVS2w5Q1QtN2ZzRndqN0wwMDM3aXNtb1F2Z1M0?oc=5",
    "published": "2026-12-08T15:23:43+09:00",
    "first_seen": "2026-12-27T00:37:56+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -23,7 +179,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wdTlTR0RXYkIwTWpfYUZNdjlZQmIxOEpveHlSQVVRU3FXQVdQZGMxTUJOTDFRN3BYek1nV3E0QkhKZHIzWVB2OXE5MWRiN2NLeXFRUllPUTRwYVRtTG9hZlVKUDgwUi02T2ZN?oc=5",
    "published": "2026-12-18T11:01:37+09:00",
    "first_seen": "2026-12-27T00:37:56+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -35,7 +191,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OREFCVm9faTFmZTloMTlGa1JtRFZZSHk1Z09GRHl3TUZoNUNWSkg1azV5X0JRMEJSZ01DUmZoMUhhWnFMaTlva2NlSko5Zw?oc=5",
    "published": "2026-12-25T21:00:00+09:00",
    "first_seen": "2026-12-27T00:37:56+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -47,7 +203,7 @@
    "url": "https://www.k-comitia.com/blog/2026/12/2114/",
    "published": null,
    "first_seen": "2026-12-27T00:37:56+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -71,7 +227,7 @@
    "url": "https://demachiza.com/event/20867",
    "published": null,
    "first_seen": "2026-12-27T00:37:56+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -83,7 +239,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90RzVKNlRqa2h6SW04WFRzblhuaGNiSXVPOTVyZUVJV3ZSS1FLSjhFMWdJRG5LTll3RVdRMGdxdmpCUkdCdkIzTTFabDhUQQ?oc=5",
    "published": "2026-12-25T19:04:00+09:00",
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -107,7 +263,7 @@
    "url": "https://manzaigekijyo.yoshimoto.co.jp/2026/12/8-12.html",
    "published": null,
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -119,7 +275,7 @@
    "url": "https://kyotomm.jp/news/closurenotice26-27/",
    "published": "2026-12-25T13:51:23+09:00",
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -131,7 +287,7 @@
    "url": "https://kyotomm.jp/news/manga_studies_call_for_papers/",
    "published": "2026-12-25T11:50:04+09:00",
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -143,7 +299,7 @@
    "url": "https://kyomaf.kyoto/",
    "published": null,
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -155,7 +311,7 @@
    "url": "https://kintetsuartkan.jp/info/1315/",
    "published": null,
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -167,7 +323,7 @@
    "url": "https://happyell.co.jp/jcb-magical-christmas2027",
    "published": "2026-12-25T07:00:26+09:00",
    "first_seen": "2026-12-26T01:27:06+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -179,7 +335,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e622682/",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -191,7 +347,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e629100/",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -203,7 +359,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e629100/",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -215,7 +371,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e629100/",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -227,7 +383,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/10week-1.html",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -239,7 +395,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/127-3-1.html",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -251,7 +407,7 @@
    "url": "https://ngk.yoshimoto.co.jp/2026/12/03.html",
    "published": null,
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -275,7 +431,7 @@
    "url": "https://happyell.co.jp/vr-samurais-dream-kids",
    "published": "2026-12-24T14:56:58+09:00",
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -287,7 +443,7 @@
    "url": "https://happyell.co.jp/usj-cupnoodle2027",
    "published": "2026-12-24T11:56:39+09:00",
    "first_seen": "2026-12-25T01:20:42+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -299,7 +455,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e629027/",
    "published": null,
    "first_seen": "2026-12-24T01:28:44+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -311,7 +467,7 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OZjZTTUt4dlJXSDhDdDlJU0ZSSVlMLTJFc3pKMW5GQWJ1eVkySFBNN2VIUTQ4RklHelQtS0hPOWVRQjE3ZkFFdUY4YWppWl9KeVRuNG40LTNUZk40dEE1WDhaSUxhM0JjUHdNZm9HU2E5ZWl1dEtfZ05OYw?oc=5",
    "published": "2026-12-23T17:48:10+09:00",
    "first_seen": "2026-12-24T01:28:44+09:00",
-   "last_seen": "2026-12-24T01:28:44+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -335,7 +491,7 @@
    "url": "https://demachiza.com/event/20845",
    "published": null,
    "first_seen": "2026-12-24T01:28:44+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -347,7 +503,7 @@
    "url": "https://www.akaboo.jp/event/",
    "published": null,
    "first_seen": "2026-12-24T01:28:44+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -359,7 +515,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e626045/",
    "published": null,
    "first_seen": "2026-12-23T01:37:36+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -371,7 +527,7 @@
    "url": "https://www.walkerplus.com/event/ar0727e626853/",
    "published": null,
    "first_seen": "2026-12-23T01:37:36+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -395,7 +551,7 @@
    "url": "https://happyell.co.jp/legoland-ninjago-world2027",
    "published": "2026-12-22T11:47:41+09:00",
    "first_seen": "2026-12-23T01:37:36+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -407,7 +563,7 @@
    "url": "https://happyell.co.jp/dragonquestisland2027",
    "published": "2026-12-22T07:30:25+09:00",
    "first_seen": "2026-12-23T01:37:36+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -419,7 +575,7 @@
    "url": "https://www.hanjotei.jp/performances/night/65997/",
    "published": "2027-02-27T23:58:00+09:00",
    "first_seen": "2026-12-23T01:37:36+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -443,7 +599,7 @@
    "url": "https://www.walkerplus.com/event/ar0728e628449/",
    "published": null,
    "first_seen": "2026-12-22T03:50:13+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -455,7 +611,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjelJoRmMyT1RlR2VESTdKcW9MbVZqcl9mTmhWd2EwRGt2RC1EUHVBVDNvMmZRckZidXFRbFdOZTZuS1JLd3BkOTBIQWx1cWl5dEJLcVcySmRIZHhMN0J5bWpTQnNjclE1MFlvNF9B?oc=5",
    "published": "2026-12-21T11:31:43+09:00",
    "first_seen": "2026-12-22T03:50:13+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -467,7 +623,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfUFFFcGhlWFUwRFRGdlYtMm1idFhteWhlZ3dUcTJjU0NzWFl3b1lPOUdyS0xhNWczNHRBenhfSGRDUTFpVGt5allza1pKTXg0eXRXYU5R0gFbQVVfeXFMTjZWZzBhX3gtekhEVzR2N2R0NlYzVk9tZTVWaXZrQmZweGt0UE5BY01SOWFyamlsYkRMTXhHclMzOXFMRFk2QmxmMTJxOHVMX1EyWVM1V3doa2VEMA?oc=5",
    "published": "2026-12-14T13:34:53+09:00",
    "first_seen": "2026-12-22T03:50:13+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -479,7 +635,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1SEFHODNUVFpXdTJvdVM1Nnk4SE0zb29xYnlSWFlkNWJId2s5RXhuZ2pReXVvTDJnUEcxcFBTVnlXaExGNmVOSHRJQWpRMkZTLXZVQw?oc=5",
    "published": "2026-12-17T21:09:15+09:00",
    "first_seen": "2026-12-22T03:50:13+09:00",
-   "last_seen": "2026-12-23T01:37:36+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -491,7 +647,7 @@
    "url": "https://kyotomm.jp/news/material_access_suspension/",
    "published": "2026-12-21T15:06:55+09:00",
    "first_seen": "2026-12-22T03:50:13+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -503,7 +659,7 @@
    "url": "https://kyotomm.jp/news/kamishibai_january2027/",
    "published": "2026-12-21T11:00:26+09:00",
    "first_seen": "2026-12-22T03:50:13+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
+   "last_seen": "2026-12-28T00:59:58+09:00",
    "baseline": false
   },
   {
@@ -516,90 +672,6 @@
    "published": null,
    "first_seen": "2026-12-22T03:50:13+09:00",
    "last_seen": "2026-12-22T03:50:13+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:dc0dbbf6737b",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "特撰落語会 春風亭昇太 林家たい平 二人会",
-   "url": "https://www.walkerplus.com/event/ar0725e627025/",
-   "published": null,
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-owarai:226922c2c858",
-   "source": "walker-kansai-owarai",
-   "source_name": "ウォーカープラス 関西 伝統芸能・お笑いライブ",
-   "genre": "お笑い",
-   "title": "奈良県無形民俗文化財指定の歴史ある行事",
-   "url": "https://www.walkerplus.com/event/ar0729e625267/",
-   "published": null,
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-movie:7dbcbbb4866c",
-   "source": "walker-kansai-movie",
-   "source_name": "ウォーカープラス 関西 映画イベント",
-   "genre": "映画",
-   "title": "ウィークエンド・シネマ2月「山河遥かなり」",
-   "url": "https://www.walkerplus.com/event/ar0727e628194/",
-   "published": null,
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-21T00:11:31+09:00",
-   "baseline": false
-  },
-  {
-   "id": "walker-kansai-movie:3e3a91c0bad1",
-   "source": "walker-kansai-movie",
-   "source_name": "ウォーカープラス 関西 映画イベント",
-   "genre": "映画",
-   "title": "Kukaku映画会 免許返納！？",
-   "url": "https://www.walkerplus.com/event/ar0727e627837/",
-   "published": null,
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
-   "baseline": false
-  },
-  {
-   "id": "news-daw90000-live:19974e8122c3",
-   "source": "news-daw90000-live",
-   "source_name": "ニュース: ダウ90000 の公演",
-   "genre": "お笑い",
-   "title": "【津市】ママタルト＆ダウ90000園田がやってくる♪観覧無料の「年末スペシャルお笑いライブ」が12月29日に開催。 - 号外NET 津市",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKdGJCRUJVWVBvTXg4R3A2bFlNRTVCRnFFcnNtSEQyQ2h6SnY5TXBVeFhaeEFwaTR0OWxpUWpqZjhKSlZLTzV1MEt0OE8zMHNfSHNhVEhHR3pjZGVmd0JfclpVTFZob0wzRVJMTUV4SVpHT3JPTTh1UUNOa002UQ?oc=5",
-   "published": "2026-12-20T07:53:21+09:00",
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
-   "baseline": false
-  },
-  {
-   "id": "nanagei:d3d1ae1ad64b",
-   "source": "nanagei",
-   "source_name": "第七藝術劇場 上映作品・イベント",
-   "genre": "映画",
-   "title": "--> 2/20(土) 走馬灯",
-   "url": "https://www.nanagei.com/mv/mv_n2244.html",
-   "published": null,
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
-   "baseline": false
-  },
-  {
-   "id": "happyell:dcb81dea0199",
-   "source": "happyell",
-   "source_name": "ハピエル（関西のアニメ展・マンガ展）",
-   "genre": "アニメ・マンガ",
-   "title": "ねぶた師・北村麻子さんに聞く！太秦映画村の冬ねぶた祭りに込めた思い",
-   "url": "https://happyell.co.jp/eigamura-nebuta-kitamura-asako",
-   "published": "2026-12-20T11:26:33+09:00",
-   "first_seen": "2026-12-21T00:11:31+09:00",
-   "last_seen": "2026-12-27T00:37:56+09:00",
    "baseline": false
   }
  ]
