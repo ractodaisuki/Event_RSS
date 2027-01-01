@@ -4,7 +4,112 @@
     <title>関西イベント新着（Event_RSS）</title>
     <link>https://github.com/ractodaisuki/Event_RSS</link>
     <description>関西のアニメ・お笑い・映画などの情報源から、新しく見つかった項目</description>
-    <lastBuildDate>Fri, 01 Jan 2027 02:05:50 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:15:50 +0900</lastBuildDate>
+    <item>
+      <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] 大阪城イルミナージュ</title>
+      <link>https://www.walkerplus.com/event/ar0727e205972/</link>
+      <guid isPermaLink="false">walker-kansai-owarai:5952eb7f6f43</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] たにまち能（1月）</title>
+      <link>https://www.walkerplus.com/event/ar0727e625470/</link>
+      <guid isPermaLink="false">walker-kansai-owarai:5e94460be6fb</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ウォーカープラス 関西 映画イベント] 大阪城イルミナージュ</title>
+      <link>https://www.walkerplus.com/event/ar0727e205972/</link>
+      <guid isPermaLink="false">walker-kansai-movie:5952eb7f6f43</guid>
+      <category>映画</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ウォーカープラス 関西 アニメ・ゲーム] 大阪城イルミナージュ</title>
+      <link>https://www.walkerplus.com/event/ar0727e205972/</link>
+      <guid isPermaLink="false">walker-kansai-anime:5952eb7f6f43</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: 梨（ホラー作家）の展示・イベント] 来場者10万人を記録した「行方不明展」を手掛けたホラー作家 梨×株式会社 闇×テレビ東京 大森時生による『恐怖心展』Franz K Endo ティザー動画と雪下まゆによるオルタナティブポスター公開 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5DM0FpWl9tdmpWSUdCNXpTai1fbkpmV2RmcE00WDJKRDZZY1liZXV0Si1MVnZrTzE1NTZQSWE2RlV4dFhZQnpPYUFMM0c0cU44QjVtZ00xcGdJdklWTFVpazRNbVdrelF3U21F?oc=5</link>
+      <guid isPermaLink="false">news-nashi-horror:0cb1a7fc6325</guid>
+      <category>アート・展示</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ニュース: 関西のエヴァンゲリオン展示・イベント] 【大阪】『エヴァンゲリオン』前田真宏氏が描いた巨大壁面画、ひらパーで初公開へ 「30周年記念展」追加情報 - 山陽新聞</title>
+      <link>https://news.google.com/rss/articles/CBMid0FVX3lxTE5zXzVJUnRrYmhkLTlKTUZaU3ExVEwwYzFfRkE5WGVPSHhRS2JzRkZ3QXdjeGtKN2YzbGQ5VHZCaVU1RGRuanBUNXc5X2h0SGxCd0ZvUTZCTWRlbTM5TnBOeHZnMTJ5TW5hZzI0b3dkUzktYjUwTmlF?oc=5</link>
+      <guid isPermaLink="false">news-evangelion-kansai:b6942c355210</guid>
+      <category>アニメ・マンガ</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 笑福亭たま・笑福亭喬介 ハチャメチャ二人会</title>
+      <link>https://www.hanjotei.jp/performances/night/66206/</link>
+      <guid isPermaLink="false">hanjotei:1f218c8a8acf</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 福笑の朝だ。落語だ。繁昌亭！vol.10～演るのも聴くのも昼飯前！～</title>
+      <link>https://www.hanjotei.jp/performances/morning/66318/</link>
+      <guid isPermaLink="false">hanjotei:a17533a22d98</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 桂惣兵衛12ヶ月連続独演会ファイナル</title>
+      <link>https://www.hanjotei.jp/performances/night/66450/</link>
+      <guid isPermaLink="false">hanjotei:1aa15c5c13ab</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 月亭方正 小佐田定雄 釈徹宗 三人会</title>
+      <link>https://www.hanjotei.jp/performances/night/66494/</link>
+      <guid isPermaLink="false">hanjotei:3ac7e3d3ebc9</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 昼席：番組案内</title>
+      <link>https://www.hanjotei.jp/performances/day/66709/</link>
+      <guid isPermaLink="false">hanjotei:ec7dac6b0ae6</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 昼席：番組案内</title>
+      <link>https://www.hanjotei.jp/performances/day/66707/</link>
+      <guid isPermaLink="false">hanjotei:9bd398c57a88</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 昼席：番組案内</title>
+      <link>https://www.hanjotei.jp/performances/day/66705/</link>
+      <guid isPermaLink="false">hanjotei:2dce124bccc2</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] 六代桂文枝独演会 ～其の弐拾参～</title>
+      <link>https://www.hanjotei.jp/performances/night/66260/</link>
+      <guid isPermaLink="false">hanjotei:6f8c8c1e80dc</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[天満天神繁昌亭 公演] ◆天神寄席3月席「おべんちゃらの効用」</title>
+      <link>https://www.hanjotei.jp/performances/night/66325/</link>
+      <guid isPermaLink="false">hanjotei:a10fe6b60922</guid>
+      <category>お笑い</category>
+      <pubDate>Sat, 02 Jan 2027 02:15:50 +0900</pubDate>
+    </item>
     <item>
       <title>[ウォーカープラス 関西 伝統芸能・お笑いライブ] 初心者向け！バラの冬剪定体験・講習</title>
       <link>https://www.walkerplus.com/event/ar0727e630086/</link>
@@ -364,6 +469,13 @@
     </item>
     <item>
       <title>[映画.com 公開予定] 作品情報</title>
+      <link>https://eiga.com/movie/107206/</link>
+      <guid isPermaLink="false">eiga-coming:0d03ee9f0bdc</guid>
+      <category>映画</category>
+      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[映画.com 公開予定] 作品情報</title>
       <link>https://eiga.com/movie/107005/</link>
       <guid isPermaLink="false">eiga-coming:0dfb151285a5</guid>
       <category>映画</category>
@@ -371,8 +483,36 @@
     </item>
     <item>
       <title>[映画.com 公開予定] 作品情報</title>
+      <link>https://eiga.com/movie/107395/</link>
+      <guid isPermaLink="false">eiga-coming:1c0f4ed71a13</guid>
+      <category>映画</category>
+      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[映画.com 公開予定] 作品情報</title>
       <link>https://eiga.com/movie/107060/</link>
       <guid isPermaLink="false">eiga-coming:23e5ede78bc0</guid>
+      <category>映画</category>
+      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[映画.com 公開予定] 作品情報</title>
+      <link>https://eiga.com/movie/106632/</link>
+      <guid isPermaLink="false">eiga-coming:26084ec8d9a1</guid>
+      <category>映画</category>
+      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[映画.com 公開予定] 作品情報</title>
+      <link>https://eiga.com/movie/107678/</link>
+      <guid isPermaLink="false">eiga-coming:383044735ea3</guid>
+      <category>映画</category>
+      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>[映画.com 公開予定] 作品情報</title>
+      <link>https://eiga.com/movie/107354/</link>
+      <guid isPermaLink="false">eiga-coming:6c2bbc1d7c2f</guid>
       <category>映画</category>
       <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
     </item>
@@ -387,41 +527,6 @@
       <title>[映画.com 公開予定] 作品情報</title>
       <link>https://eiga.com/movie/106049/</link>
       <guid isPermaLink="false">eiga-coming:8e1b25a8089a</guid>
-      <category>映画</category>
-      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
-    </item>
-    <item>
-      <title>[映画.com 公開予定] 作品情報</title>
-      <link>https://eiga.com/movie/106632/</link>
-      <guid isPermaLink="false">eiga-coming:26084ec8d9a1</guid>
-      <category>映画</category>
-      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
-    </item>
-    <item>
-      <title>[映画.com 公開予定] 作品情報</title>
-      <link>https://eiga.com/movie/107354/</link>
-      <guid isPermaLink="false">eiga-coming:6c2bbc1d7c2f</guid>
-      <category>映画</category>
-      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
-    </item>
-    <item>
-      <title>[映画.com 公開予定] 作品情報</title>
-      <link>https://eiga.com/movie/107206/</link>
-      <guid isPermaLink="false">eiga-coming:0d03ee9f0bdc</guid>
-      <category>映画</category>
-      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
-    </item>
-    <item>
-      <title>[映画.com 公開予定] 作品情報</title>
-      <link>https://eiga.com/movie/107678/</link>
-      <guid isPermaLink="false">eiga-coming:383044735ea3</guid>
-      <category>映画</category>
-      <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
-    </item>
-    <item>
-      <title>[映画.com 公開予定] 作品情報</title>
-      <link>https://eiga.com/movie/107395/</link>
-      <guid isPermaLink="false">eiga-coming:1c0f4ed71a13</guid>
       <category>映画</category>
       <pubDate>Fri, 01 Jan 2027 02:05:50 +0900</pubDate>
     </item>
@@ -1236,62 +1341,6 @@
       <guid isPermaLink="false">demachiza-event:acee10afa320</guid>
       <category>映画</category>
       <pubDate>Sun, 27 Dec 2026 00:37:56 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ニュース: 十九人 の公演] 「M-1グランプリ2026スペシャルツアー」開催決定！王者・豪快キャプテンら続々 - ナタリー</title>
-      <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE90RzVKNlRqa2h6SW04WFRzblhuaGNiSXVPOTVyZUVJV3ZSS1FLSjhFMWdJRG5LTll3RVdRMGdxdmpCUkdCdkIzTTFabDhUQQ?oc=5</link>
-      <guid isPermaLink="false">news-jukyunin-live:1cc726798fca</guid>
-      <category>お笑い</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ニュース: ダウ90000 の公演] 9番街レトロなかむら、ラランド・サーヤ、ダウ90000蓮見のライブ再び（お笑いナタリー） - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBueTR2ZFpKZUJjVjdKRmlqekhUcEZtQS1mVG51WEg3b1NTOTdHRnhPMWVwdnlvZUpCY3BxUDZ3RVV1bEtoVXEzQjgwYjByOE1KMjEyWWhFM184T1NFZ3BRS0cyUS1ZYUNtelh4QW9UcGpKNlpJbTdyUG9kYVlzcnM?oc=5</link>
-      <guid isPermaLink="false">news-daw90000-live:b78da623c7c4</guid>
-      <category>お笑い</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[よしもと漫才劇場 お知らせ] 2026年12月25日 2027年2月スケジュールアップしました！</title>
-      <link>https://manzaigekijyo.yoshimoto.co.jp/2026/12/8-12.html</link>
-      <guid isPermaLink="false">manzaigekijyo:9f0d14d04b7c</guid>
-      <category>お笑い</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[京都国際マンガミュージアム] 年末年始休館のお知らせ（12/26 ～1/6）</title>
-      <link>https://kyotomm.jp/news/closurenotice26-27/</link>
-      <guid isPermaLink="false">kyotomm:16375b0b6163</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[京都国際マンガミュージアム] 【2027年3月31日〆切】オンライン学術雑誌『マンガ・スタディーズ』で論文募集開始！</title>
-      <link>https://kyotomm.jp/news/manga_studies_call_for_papers/</link>
-      <guid isPermaLink="false">kyotomm:4272d5061591</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[京まふ 公式] 京まふ 公式 のページが更新されました</title>
-      <link>https://kyomaf.kyoto/</link>
-      <guid isPermaLink="false">kyomaf:ca4ff092f9b5</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[近鉄アート館] ［ハルカス寄席 2月・3月］</title>
-      <link>https://kintetsuartkan.jp/info/1315/</link>
-      <guid isPermaLink="false">kintetsu-artkan:6d04bf5c213a</guid>
-      <category>お笑い</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ハピエル（関西のアニメ展・マンガ展）] JCB マジカル クリスマス 2027開催！ディズニー貸切の応募方法・3コース比較と2026年レポート</title>
-      <link>https://happyell.co.jp/jcb-magical-christmas2027</link>
-      <guid isPermaLink="false">happyell:2d7b900cf1a4</guid>
-      <category>アニメ・マンガ</category>
-      <pubDate>Sat, 26 Dec 2026 01:27:06 +0900</pubDate>
     </item>
   </channel>
 </rss>
